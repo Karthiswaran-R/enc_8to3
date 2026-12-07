@@ -1,0 +1,35 @@
+# SCL PDK symlinks, directories, and technology files
+scripts/pdk_v1
+pdk/
+pdks/
+SCL_*_PDK*/
+*.lib
+*.lef
+*.tlef
+*.drc
+*.lvs
+
+# Simulation waveforms and compiled simulation binaries
+*.vcd
+*.fst
+*.lxt
+*.lxt2
+*.ghw
+*.vvp
+obj_dir/
+simv*
+csrc/
+*.daidir/
+
+# Binary OpenROAD databases
+*.odb
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Editor and OS temporary files
+*.swp
+*.swo
+*~
+.DS_Store

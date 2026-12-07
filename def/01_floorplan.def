@@ -1,0 +1,197 @@
+VERSION 5.8 ;
+DIVIDERCHAR "/" ;
+BUSBITCHARS "[]" ;
+DESIGN pri_enc_8to3_core ;
+UNITS DISTANCE MICRONS 1000 ;
+DIEAREA ( 0 0 ) ( 2340000 2340000 ) ;
+ROW ROW_0 CORE 912600 988650 N DO 132 BY 1 STEP 3900 0 ;
+ROW ROW_2 CORE 912600 1039350 N DO 132 BY 1 STEP 3900 0 ;
+ROW ROW_4 CORE 912600 1090050 N DO 132 BY 1 STEP 3900 0 ;
+ROW ROW_6 CORE 912600 1140750 N DO 132 BY 1 STEP 3900 0 ;
+ROW ROW_8 CORE 912600 1191450 N DO 132 BY 1 STEP 3900 0 ;
+ROW ROW_10 CORE 912600 1242150 N DO 132 BY 1 STEP 3900 0 ;
+ROW ROW_12 CORE 912600 1292850 N DO 132 BY 1 STEP 3900 0 ;
+ROW ROW_14 CORE 912600 1343550 N DO 132 BY 1 STEP 3900 0 ;
+TRACKS X 3700 DO 632 STEP 3700 LAYER metal1 ;
+TRACKS Y 3700 DO 632 STEP 3700 LAYER metal1 ;
+TRACKS X 1950 DO 600 STEP 3900 LAYER metal2 ;
+TRACKS Y 3900 DO 599 STEP 3900 LAYER metal2 ;
+COMPONENTS 41 ;
+    - u_drv0_gs INVR00 ;
+    - u_drv0_valid INVR00 ;
+    - u_drv0_y0 INVR00 ;
+    - u_drv0_y1 INVR00 ;
+    - u_drv0_y2 INVR00 ;
+    - u_drv1_gs INVR05 ;
+    - u_drv1_valid INVR05 ;
+    - u_drv1_y0 INVR05 ;
+    - u_drv1_y1 INVR05 ;
+    - u_drv1_y2 INVR05 ;
+    - u_logic__27_ INVR00 ;
+    - u_logic__28_ INVR00 ;
+    - u_logic__29_ INVR00 ;
+    - u_logic__30_ INVR00 ;
+    - u_logic__31_ ORND00 ;
+    - u_logic__32_ NOR200 ;
+    - u_logic__33_ NOR400 ;
+    - u_logic__34_ AND300 ;
+    - u_logic__35_ ADNR00 ;
+    - u_logic__36_ INVR00 ;
+    - u_logic__37_ ADNR00 ;
+    - u_logic__38_ NOR200 ;
+    - u_logic__39_ OR3100 ;
+    - u_logic__40_ ADNR00 ;
+    - u_logic__41_ NOR201 ;
+    - u_logic__42_ NND200 ;
+    - u_logic__43_ NOR300 ;
+    - u_logic__44_ NOR201 ;
+    - u_logic__45_ DFCL11 ;
+    - u_logic__46_ DFCL11 ;
+    - u_logic__47_ DFCL11 ;
+    - u_logic__48_ DFCL11 ;
+    - u_logic__49_ DFCL11 ;
+    - u_logic__50_ DFCL11 ;
+    - u_logic__51_ DFCL11 ;
+    - u_logic__52_ DFCL11 ;
+    - u_logic__53_ DFCL11 ;
+    - u_logic__54_ DFCL11 ;
+    - u_logic__55_ DFCL11 ;
+    - u_logic__56_ DFCL11 ;
+    - u_logic__57_ DFCL11 ;
+END COMPONENTS
+PINS 16 ;
+    - clk + NET clk + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -1250 -2500 ) ( 1250 2500 )
+        + FIXED ( 891150 2337500 ) N ;
+    - d_in[0] + NET d_in[0] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -1250 -2500 ) ( 1250 2500 )
+        + FIXED ( 189150 2500 ) N ;
+    - d_in[1] + NET d_in[1] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -1250 -2500 ) ( 1250 2500 )
+        + FIXED ( 540150 2500 ) N ;
+    - d_in[2] + NET d_in[2] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -1250 -2500 ) ( 1250 2500 )
+        + FIXED ( 891150 2500 ) N ;
+    - d_in[3] + NET d_in[3] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -1250 -2500 ) ( 1250 2500 )
+        + FIXED ( 1242150 2500 ) N ;
+    - d_in[4] + NET d_in[4] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -1250 -2500 ) ( 1250 2500 )
+        + FIXED ( 1589250 2500 ) N ;
+    - d_in[5] + NET d_in[5] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -1250 -2500 ) ( 1250 2500 )
+        + FIXED ( 1940250 2500 ) N ;
+    - d_in[6] + NET d_in[6] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -1250 -2500 ) ( 1250 2500 )
+        + FIXED ( 2291250 2500 ) N ;
+    - d_in[7] + NET d_in[7] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal1 ( -2500 -1250 ) ( 2500 1250 )
+        + FIXED ( 2500 192400 ) N ;
+    - en + NET en + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal1 ( -2500 -1250 ) ( 2500 1250 )
+        + FIXED ( 2500 540200 ) N ;
+    - gs + NET gs + DIRECTION OUTPUT + USE SIGNAL
+      + PORT
+        + LAYER metal1 ( -2500 -1250 ) ( 2500 1250 )
+        + FIXED ( 2337500 2142300 ) N ;
+    - rst_n + NET rst_n + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -1250 -2500 ) ( 1250 2500 )
+        + FIXED ( 189150 2337500 ) N ;
+    - valid + NET valid + DIRECTION OUTPUT + USE SIGNAL
+      + PORT
+        + LAYER metal1 ( -2500 -1250 ) ( 2500 1250 )
+        + FIXED ( 2337500 1794500 ) N ;
+    - y[0] + NET y[0] + DIRECTION OUTPUT + USE SIGNAL
+      + PORT
+        + LAYER metal1 ( -2500 -1250 ) ( 2500 1250 )
+        + FIXED ( 2337500 203500 ) N ;
+    - y[1] + NET y[1] + DIRECTION OUTPUT + USE SIGNAL
+      + PORT
+        + LAYER metal1 ( -2500 -1250 ) ( 2500 1250 )
+        + FIXED ( 2337500 551300 ) N ;
+    - y[2] + NET y[2] + DIRECTION OUTPUT + USE SIGNAL
+      + PORT
+        + LAYER metal1 ( -2500 -1250 ) ( 2500 1250 )
+        + FIXED ( 2337500 1254300 ) N ;
+END PINS
+NETS 65 ;
+    - clk ( PIN clk ) ( u_logic__57_ C ) ( u_logic__56_ C ) ( u_logic__55_ C ) ( u_logic__54_ C ) ( u_logic__53_ C ) ( u_logic__52_ C )
+      ( u_logic__51_ C ) ( u_logic__50_ C ) ( u_logic__49_ C ) ( u_logic__48_ C ) ( u_logic__47_ C ) ( u_logic__46_ C ) ( u_logic__45_ C ) + USE SIGNAL ;
+    - d_in[0] ( PIN d_in[0] ) ( u_logic__50_ D ) + USE SIGNAL ;
+    - d_in[1] ( PIN d_in[1] ) ( u_logic__51_ D ) + USE SIGNAL ;
+    - d_in[2] ( PIN d_in[2] ) ( u_logic__52_ D ) + USE SIGNAL ;
+    - d_in[3] ( PIN d_in[3] ) ( u_logic__53_ D ) + USE SIGNAL ;
+    - d_in[4] ( PIN d_in[4] ) ( u_logic__54_ D ) + USE SIGNAL ;
+    - d_in[5] ( PIN d_in[5] ) ( u_logic__55_ D ) + USE SIGNAL ;
+    - d_in[6] ( PIN d_in[6] ) ( u_logic__56_ D ) + USE SIGNAL ;
+    - d_in[7] ( PIN d_in[7] ) ( u_logic__57_ D ) + USE SIGNAL ;
+    - en ( PIN en ) ( u_logic__49_ D ) + USE SIGNAL ;
+    - gs ( PIN gs ) ( u_drv1_gs OUT1 ) + USE SIGNAL ;
+    - gs_b ( u_drv1_gs IN1 ) ( u_drv0_gs OUT1 ) + USE SIGNAL ;
+    - gs_int ( u_logic__45_ Q ) ( u_drv0_valid IN1 ) ( u_drv0_gs IN1 ) + USE SIGNAL ;
+    - rst_n ( PIN rst_n ) ( u_logic__57_ CLR ) ( u_logic__56_ CLR ) ( u_logic__55_ CLR ) ( u_logic__54_ CLR ) ( u_logic__53_ CLR ) ( u_logic__52_ CLR )
+      ( u_logic__51_ CLR ) ( u_logic__50_ CLR ) ( u_logic__49_ CLR ) ( u_logic__48_ CLR ) ( u_logic__47_ CLR ) ( u_logic__46_ CLR ) ( u_logic__45_ CLR ) + USE SIGNAL ;
+    - u_logic__00_ ( u_logic__37_ IN1 ) ( u_logic__27_ OUT1 ) + USE SIGNAL ;
+    - u_logic__01_ ( u_logic__35_ IN1 ) ( u_logic__28_ OUT1 ) + USE SIGNAL ;
+    - u_logic__02_ ( u_logic__31_ IN1 ) ( u_logic__29_ OUT1 ) + USE SIGNAL ;
+    - u_logic__03_ ( u_logic__31_ IN3 ) ( u_logic__30_ OUT1 ) + USE SIGNAL ;
+    - u_logic__04_ ( u_logic__35_ IN2 ) ( u_logic__31_ OUT1 ) + USE SIGNAL ;
+    - u_logic__05_ ( u_logic__42_ IN1 ) ( u_logic__39_ IN3 ) ( u_logic__34_ IN2 ) ( u_logic__32_ OUT1 ) + USE SIGNAL ;
+    - u_logic__06_ ( u_logic__42_ IN2 ) ( u_logic__41_ IN2 ) ( u_logic__34_ IN3 ) ( u_logic__33_ OUT1 ) + USE SIGNAL ;
+    - u_logic__07_ ( u_logic__35_ IN3 ) ( u_logic__34_ OUT1 ) + USE SIGNAL ;
+    - u_logic__08_ ( u_logic__37_ IN2 ) ( u_logic__35_ OUT1 ) + USE SIGNAL ;
+    - u_logic__09_ ( u_logic__44_ IN1 ) ( u_logic__41_ IN1 ) ( u_logic__40_ IN3 ) ( u_logic__37_ IN3 ) ( u_logic__36_ OUT1 ) + USE SIGNAL ;
+    - u_logic__10_ ( u_logic__40_ IN1 ) ( u_logic__38_ OUT1 ) + USE SIGNAL ;
+    - u_logic__11_ ( u_logic__40_ IN2 ) ( u_logic__39_ OUT1 ) + USE SIGNAL ;
+    - u_logic__12_ ( u_logic__43_ IN3 ) ( u_logic__42_ OUT1 ) + USE SIGNAL ;
+    - u_logic__13_ ( u_logic__44_ IN2 ) ( u_logic__43_ OUT1 ) + USE SIGNAL ;
+    - u_logic__14_ ( u_logic__45_ QB ) + USE SIGNAL ;
+    - u_logic__15_ ( u_logic__46_ QB ) + USE SIGNAL ;
+    - u_logic__16_ ( u_logic__47_ QB ) + USE SIGNAL ;
+    - u_logic__17_ ( u_logic__48_ QB ) + USE SIGNAL ;
+    - u_logic__18_ ( u_logic__49_ QB ) + USE SIGNAL ;
+    - u_logic__19_ ( u_logic__50_ QB ) + USE SIGNAL ;
+    - u_logic__20_ ( u_logic__51_ QB ) + USE SIGNAL ;
+    - u_logic__21_ ( u_logic__52_ QB ) + USE SIGNAL ;
+    - u_logic__22_ ( u_logic__53_ QB ) + USE SIGNAL ;
+    - u_logic__23_ ( u_logic__54_ QB ) + USE SIGNAL ;
+    - u_logic__24_ ( u_logic__55_ QB ) + USE SIGNAL ;
+    - u_logic__25_ ( u_logic__56_ QB ) + USE SIGNAL ;
+    - u_logic__26_ ( u_logic__57_ QB ) + USE SIGNAL ;
+    - u_logic_d_in_q[0] ( u_logic__50_ Q ) ( u_logic__43_ IN2 ) + USE SIGNAL ;
+    - u_logic_d_in_q[1] ( u_logic__51_ Q ) ( u_logic__43_ IN1 ) ( u_logic__34_ IN1 ) + USE SIGNAL ;
+    - u_logic_d_in_q[2] ( u_logic__52_ Q ) ( u_logic__32_ IN1 ) + USE SIGNAL ;
+    - u_logic_d_in_q[3] ( u_logic__53_ Q ) ( u_logic__32_ IN2 ) ( u_logic__29_ IN1 ) + USE SIGNAL ;
+    - u_logic_d_in_q[4] ( u_logic__54_ Q ) ( u_logic__39_ IN1 ) ( u_logic__33_ IN2 ) ( u_logic__31_ IN2 ) + USE SIGNAL ;
+    - u_logic_d_in_q[5] ( u_logic__55_ Q ) ( u_logic__39_ IN2 ) ( u_logic__33_ IN3 ) ( u_logic__30_ IN1 ) + USE SIGNAL ;
+    - u_logic_d_in_q[6] ( u_logic__56_ Q ) ( u_logic__38_ IN2 ) ( u_logic__33_ IN4 ) ( u_logic__28_ IN1 ) + USE SIGNAL ;
+    - u_logic_d_in_q[7] ( u_logic__57_ Q ) ( u_logic__38_ IN1 ) ( u_logic__33_ IN1 ) ( u_logic__27_ IN1 ) + USE SIGNAL ;
+    - u_logic_en_q ( u_logic__49_ Q ) ( u_logic__36_ IN1 ) + USE SIGNAL ;
+    - u_logic_gs_next ( u_logic__45_ D ) ( u_logic__44_ OUT1 ) + USE SIGNAL ;
+    - u_logic_y[0] ( u_logic__46_ Q ) ( u_drv0_y0 IN1 ) + USE SIGNAL ;
+    - u_logic_y[1] ( u_logic__47_ Q ) ( u_drv0_y1 IN1 ) + USE SIGNAL ;
+    - u_logic_y[2] ( u_logic__48_ Q ) ( u_drv0_y2 IN1 ) + USE SIGNAL ;
+    - u_logic_y_next[0] ( u_logic__46_ D ) ( u_logic__37_ OUT1 ) + USE SIGNAL ;
+    - u_logic_y_next[1] ( u_logic__47_ D ) ( u_logic__40_ OUT1 ) + USE SIGNAL ;
+    - u_logic_y_next[2] ( u_logic__48_ D ) ( u_logic__41_ OUT1 ) + USE SIGNAL ;
+    - valid ( PIN valid ) ( u_drv1_valid OUT1 ) + USE SIGNAL ;
+    - valid_b ( u_drv1_valid IN1 ) ( u_drv0_valid OUT1 ) + USE SIGNAL ;
+    - y[0] ( PIN y[0] ) ( u_drv1_y0 OUT1 ) + USE SIGNAL ;
+    - y[1] ( PIN y[1] ) ( u_drv1_y1 OUT1 ) + USE SIGNAL ;
+    - y[2] ( PIN y[2] ) ( u_drv1_y2 OUT1 ) + USE SIGNAL ;
+    - y_b[0] ( u_drv1_y0 IN1 ) ( u_drv0_y0 OUT1 ) + USE SIGNAL ;
+    - y_b[1] ( u_drv1_y1 IN1 ) ( u_drv0_y1 OUT1 ) + USE SIGNAL ;
+    - y_b[2] ( u_drv1_y2 IN1 ) ( u_drv0_y2 OUT1 ) + USE SIGNAL ;
+END NETS
+END DESIGN

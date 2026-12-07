@@ -1,0 +1,683 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2019  Clifford Wolf <clifford@clifford.at>           |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.9 (git sha1 1979e0b, gcc 13.3.0-6ubuntu2~24.04.1 -fPIC -Os)
+
+1. Executing Liberty frontend.
+Imported 59 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: rtl/pri_enc_8to3.v
+Parsing Verilog input from `rtl/pri_enc_8to3.v' to AST representation.
+Generating RTLIL representation for module `\pri_enc_8to3'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \pri_enc_8to3
+
+3.2. Analyzing design hierarchy..
+Top module:  \pri_enc_8to3
+Removed 0 unused modules.
+Renaming module \pri_enc_8to3 to \pri_enc_8to3_logic.
+
+4. Executing PROC pass (convert processes to netlists).
+
+4.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$rtl/pri_enc_8to3.v:89$4 in module pri_enc_8to3_logic.
+Marked 2 switch rules as full_case in process $proc$rtl/pri_enc_8to3.v:32$3 in module pri_enc_8to3_logic.
+Marked 1 switch rules as full_case in process $proc$rtl/pri_enc_8to3.v:21$1 in module pri_enc_8to3_logic.
+Removed a total of 0 dead cases.
+
+4.3. Executing PROC_INIT pass (extract init attributes).
+
+4.4. Executing PROC_ARST pass (detect async resets in processes).
+Found async reset \rst_n in `\pri_enc_8to3_logic.$proc$rtl/pri_enc_8to3.v:89$4'.
+Found async reset \rst_n in `\pri_enc_8to3_logic.$proc$rtl/pri_enc_8to3.v:21$1'.
+
+4.5. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\pri_enc_8to3_logic.$proc$rtl/pri_enc_8to3.v:89$4'.
+     1/3: $0\y[2:0]
+     2/3: $0\gs[0:0]
+     3/3: $0\valid[0:0]
+Creating decoders for process `\pri_enc_8to3_logic.$proc$rtl/pri_enc_8to3.v:32$3'.
+     1/9: $2\gs_next[0:0]
+     2/9: $2\valid_next[0:0]
+     3/9: $2\y_next[2:0]
+     4/9: $1\gs_next[0:0]
+     5/9: $1\valid_next[0:0]
+     6/9: $1\y_next[2:0]
+     7/9: $0\gs_next[0:0]
+     8/9: $0\valid_next[0:0]
+     9/9: $0\y_next[2:0]
+Creating decoders for process `\pri_enc_8to3_logic.$proc$rtl/pri_enc_8to3.v:21$1'.
+     1/2: $0\d_in_q[7:0]
+     2/2: $0\en_q[0:0]
+
+4.6. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `\pri_enc_8to3_logic.\y_next' from process `\pri_enc_8to3_logic.$proc$rtl/pri_enc_8to3.v:32$3'.
+No latch inferred for signal `\pri_enc_8to3_logic.\valid_next' from process `\pri_enc_8to3_logic.$proc$rtl/pri_enc_8to3.v:32$3'.
+No latch inferred for signal `\pri_enc_8to3_logic.\gs_next' from process `\pri_enc_8to3_logic.$proc$rtl/pri_enc_8to3.v:32$3'.
+
+4.7. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\pri_enc_8to3_logic.\valid' using process `\pri_enc_8to3_logic.$proc$rtl/pri_enc_8to3.v:89$4'.
+  created $adff cell `$procdff$54' with positive edge clock and negative level reset.
+Creating register for signal `\pri_enc_8to3_logic.\gs' using process `\pri_enc_8to3_logic.$proc$rtl/pri_enc_8to3.v:89$4'.
+  created $adff cell `$procdff$55' with positive edge clock and negative level reset.
+Creating register for signal `\pri_enc_8to3_logic.\y' using process `\pri_enc_8to3_logic.$proc$rtl/pri_enc_8to3.v:89$4'.
+  created $adff cell `$procdff$56' with positive edge clock and negative level reset.
+Creating register for signal `\pri_enc_8to3_logic.\en_q' using process `\pri_enc_8to3_logic.$proc$rtl/pri_enc_8to3.v:21$1'.
+  created $adff cell `$procdff$57' with positive edge clock and negative level reset.
+Creating register for signal `\pri_enc_8to3_logic.\d_in_q' using process `\pri_enc_8to3_logic.$proc$rtl/pri_enc_8to3.v:21$1'.
+  created $adff cell `$procdff$58' with positive edge clock and negative level reset.
+
+4.8. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `pri_enc_8to3_logic.$proc$rtl/pri_enc_8to3.v:89$4'.
+Found and cleaned up 2 empty switches in `\pri_enc_8to3_logic.$proc$rtl/pri_enc_8to3.v:32$3'.
+Removing empty process `pri_enc_8to3_logic.$proc$rtl/pri_enc_8to3.v:32$3'.
+Removing empty process `pri_enc_8to3_logic.$proc$rtl/pri_enc_8to3.v:21$1'.
+Cleaned up 2 empty switches.
+
+5. Executing OPT pass (performing simple optimizations).
+
+5.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pri_enc_8to3_logic.
+
+5.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pri_enc_8to3_logic'.
+<suppressed ~42 debug messages>
+Removed a total of 14 cells.
+
+5.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pri_enc_8to3_logic..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$30.
+    dead port 2/2 on $mux $procmux$17.
+    dead port 2/2 on $mux $procmux$43.
+Removed 3 multiplexer ports.
+<suppressed ~3 debug messages>
+
+5.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pri_enc_8to3_logic.
+    New ctrl vector for $pmux cell $procmux$21: $auto$opt_reduce.cc:132:opt_mux$60
+    New ctrl vector for $pmux cell $procmux$8: $auto$opt_reduce.cc:132:opt_mux$62
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:126:opt_mux$59: { \d_in_q [7] $procmux$22_CMP $procmux$39_CMP $procmux$36_CMP $procmux$37_CMP $procmux$38_CMP $procmux$40_CMP $procmux$41_CMP }
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:126:opt_mux$61: { \d_in_q [7] $procmux$22_CMP $procmux$39_CMP $procmux$36_CMP $procmux$37_CMP $procmux$38_CMP $procmux$40_CMP $procmux$41_CMP }
+  Optimizing cells in module \pri_enc_8to3_logic.
+Performed a total of 4 changes.
+
+5.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pri_enc_8to3_logic'.
+<suppressed ~12 debug messages>
+Removed a total of 4 cells.
+
+5.6. Executing OPT_RMDFF pass (remove dff with constant values).
+
+5.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pri_enc_8to3_logic..
+Removed 1 unused cells and 46 unused wires.
+<suppressed ~2 debug messages>
+
+5.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pri_enc_8to3_logic.
+
+5.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pri_enc_8to3_logic..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+5.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pri_enc_8to3_logic.
+    New input vector for $reduce_or cell $auto$opt_reduce.cc:126:opt_mux$61: { \d_in_q [7] $procmux$10_CMP $procmux$11_CMP $procmux$12_CMP $procmux$13_CMP $procmux$14_CMP $procmux$15_CMP $procmux$22_CMP }
+  Optimizing cells in module \pri_enc_8to3_logic.
+Performed a total of 1 changes.
+
+5.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pri_enc_8to3_logic'.
+Removed a total of 0 cells.
+
+5.13. Executing OPT_RMDFF pass (remove dff with constant values).
+
+5.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pri_enc_8to3_logic..
+
+5.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pri_enc_8to3_logic.
+
+5.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pri_enc_8to3_logic..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+5.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pri_enc_8to3_logic.
+Performed a total of 0 changes.
+
+5.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pri_enc_8to3_logic'.
+Removed a total of 0 cells.
+
+5.20. Executing OPT_RMDFF pass (remove dff with constant values).
+
+5.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pri_enc_8to3_logic..
+
+5.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pri_enc_8to3_logic.
+
+5.23. Finished OPT passes. (There is nothing left to do.)
+
+6. Executing FSM pass (extract and optimize FSM).
+
+6.1. Executing FSM_DETECT pass (finding FSMs in design).
+Not marking pri_enc_8to3_logic.y as FSM state register:
+    Register is connected to module port.
+    Users of register don't seem to benefit from recoding.
+
+6.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+6.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pri_enc_8to3_logic..
+
+6.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+6.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+6.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+6.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+7. Executing OPT pass (performing simple optimizations).
+
+7.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pri_enc_8to3_logic.
+
+7.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pri_enc_8to3_logic'.
+Removed a total of 0 cells.
+
+7.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pri_enc_8to3_logic..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+7.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pri_enc_8to3_logic.
+Performed a total of 0 changes.
+
+7.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pri_enc_8to3_logic'.
+Removed a total of 0 cells.
+
+7.6. Executing OPT_RMDFF pass (remove dff with constant values).
+
+7.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pri_enc_8to3_logic..
+
+7.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pri_enc_8to3_logic.
+
+7.9. Finished OPT passes. (There is nothing left to do.)
+
+8. Executing MEMORY pass.
+
+8.1. Executing MEMORY_DFF pass (merging $dff cells to $memrd and $memwr).
+
+8.2. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pri_enc_8to3_logic..
+
+8.3. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pri_enc_8to3_logic..
+
+8.5. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+8.6. Executing MEMORY_MAP pass (converting $mem cells to logic and flip-flops).
+
+9. Executing OPT pass (performing simple optimizations).
+
+9.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pri_enc_8to3_logic.
+
+9.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pri_enc_8to3_logic'.
+Removed a total of 0 cells.
+
+9.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pri_enc_8to3_logic..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+9.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pri_enc_8to3_logic.
+Performed a total of 0 changes.
+
+9.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pri_enc_8to3_logic'.
+Removed a total of 0 cells.
+
+9.6. Executing OPT_RMDFF pass (remove dff with constant values).
+
+9.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pri_enc_8to3_logic..
+
+9.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pri_enc_8to3_logic.
+
+9.9. Finished OPT passes. (There is nothing left to do.)
+
+10. Executing TECHMAP pass (map to technology primitives).
+
+10.1. Executing Verilog-2005 frontend: <techmap.v>
+Parsing Verilog input from `<techmap.v>' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+10.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $mux.
+Using template $paramod\_90_pmux\WIDTH=3\S_WIDTH=7 for cells of type $pmux.
+Using extmapper simplemap for cells of type $adff.
+Using extmapper simplemap for cells of type $and.
+No more expansions possible.
+<suppressed ~39 debug messages>
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pri_enc_8to3_logic.
+<suppressed ~59 debug messages>
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pri_enc_8to3_logic'.
+<suppressed ~21 debug messages>
+Removed a total of 7 cells.
+
+11.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pri_enc_8to3_logic..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+11.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pri_enc_8to3_logic.
+Performed a total of 0 changes.
+
+11.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pri_enc_8to3_logic'.
+Removed a total of 0 cells.
+
+11.6. Executing OPT_RMDFF pass (remove dff with constant values).
+
+11.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pri_enc_8to3_logic..
+Removed 0 unused cells and 38 unused wires.
+<suppressed ~1 debug messages>
+
+11.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pri_enc_8to3_logic.
+
+11.9. Finished OPT passes. (There is nothing left to do.)
+
+12. Executing DFFLIBMAP pass (mapping DFF cells to sequential cells from liberty file).
+  cell DFFL11 (noninv, pins=4, area=5.33) is a direct match for cell type $_DFF_P_.
+  cell DFCL11 (noninv, pins=5, area=7.33) is a direct match for cell type $_DFF_PN0_.
+  cell DFPR11 (noninv, pins=5, area=7.33) is a direct match for cell type $_DFF_PN1_.
+  cell DFPC11 (noninv, pins=6, area=8.33) is a direct match for cell type $_DFFSR_PNN_.
+  create mapping for $_DFF_PP0_ from mapping for $_DFF_PN0_.
+  create mapping for $_DFF_PP1_ from mapping for $_DFF_PN1_.
+  create mapping for $_DFFSR_PPN_ from mapping for $_DFFSR_PNN_.
+  create mapping for $_DFFSR_PNP_ from mapping for $_DFFSR_PNN_.
+  create mapping for $_DFFSR_PPP_ from mapping for $_DFFSR_PNP_.
+  create mapping for $_DFF_N_ from mapping for $_DFF_P_.
+  create mapping for $_DFF_NN0_ from mapping for $_DFF_PN0_.
+  create mapping for $_DFF_NP0_ from mapping for $_DFF_NN0_.
+  create mapping for $_DFF_NN1_ from mapping for $_DFF_NN0_.
+  create mapping for $_DFF_NP1_ from mapping for $_DFF_NN1_.
+  create mapping for $_DFFSR_NNN_ from mapping for $_DFFSR_PNN_.
+  create mapping for $_DFFSR_NPN_ from mapping for $_DFFSR_NNN_.
+  create mapping for $_DFFSR_NNP_ from mapping for $_DFFSR_NNN_.
+  create mapping for $_DFFSR_NPP_ from mapping for $_DFFSR_NNP_.
+  final dff cell mappings:
+    DFFL11 _DFF_N_ (.C(~C), .D( D), .Q( Q), .QB(~Q));
+    DFFL11 _DFF_P_ (.C( C), .D( D), .Q( Q), .QB(~Q));
+    DFCL11 _DFF_NN0_ (.C(~C), .CLR( R), .D( D), .Q( Q), .QB(~Q));
+    DFCL11 _DFF_NN1_ (.C(~C), .CLR( R), .D(~D), .Q(~Q), .QB( Q));
+    DFCL11 _DFF_NP0_ (.C(~C), .CLR(~R), .D( D), .Q( Q), .QB(~Q));
+    DFCL11 _DFF_NP1_ (.C(~C), .CLR(~R), .D(~D), .Q(~Q), .QB( Q));
+    DFCL11 _DFF_PN0_ (.C( C), .CLR( R), .D( D), .Q( Q), .QB(~Q));
+    DFPR11 _DFF_PN1_ (.C( C), .D( D), .PRB( R), .Q( Q), .QB(~Q));
+    DFCL11 _DFF_PP0_ (.C( C), .CLR(~R), .D( D), .Q( Q), .QB(~Q));
+    DFPR11 _DFF_PP1_ (.C( C), .D( D), .PRB(~R), .Q( Q), .QB(~Q));
+    DFPC11 _DFFSR_NNN_ (.C(~C), .CLR( R), .D( D), .PRB( S), .Q( Q), .QB(~Q));
+    DFPC11 _DFFSR_NNP_ (.C(~C), .CLR(~R), .D( D), .PRB( S), .Q( Q), .QB(~Q));
+    DFPC11 _DFFSR_NPN_ (.C(~C), .CLR( R), .D( D), .PRB(~S), .Q( Q), .QB(~Q));
+    DFPC11 _DFFSR_NPP_ (.C(~C), .CLR(~R), .D( D), .PRB(~S), .Q( Q), .QB(~Q));
+    DFPC11 _DFFSR_PNN_ (.C( C), .CLR( R), .D( D), .PRB( S), .Q( Q), .QB(~Q));
+    DFPC11 _DFFSR_PNP_ (.C( C), .CLR(~R), .D( D), .PRB( S), .Q( Q), .QB(~Q));
+    DFPC11 _DFFSR_PPN_ (.C( C), .CLR( R), .D( D), .PRB(~S), .Q( Q), .QB(~Q));
+    DFPC11 _DFFSR_PPP_ (.C( C), .CLR(~R), .D( D), .PRB(~S), .Q( Q), .QB(~Q));
+Mapping DFF cells in module `\pri_enc_8to3_logic':
+  mapped 13 $_DFF_PN0_ cells to \DFCL11 cells.
+
+13. Executing ABC pass (technology mapping using ABC).
+
+13.1. Extracting gate netlist of module `\pri_enc_8to3_logic' to `<abc-temp-dir>/input.blif'..
+Extracted 64 gates and 75 wires to a netlist network with 9 inputs and 4 outputs.
+
+13.1.1. Executing ABC.
+Running ABC command: <yosys-exe-dir>/yosys-abc -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_lib -w /labroot/OpenLane/designs/project_scl_cp8d/pri_enc_8to3/scripts/pdk_v1/digital_cp8d/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_core_typ.lib 
+ABC: Parsing finished successfully.  Parsing time =     0.01 sec
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TRAN00".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV01".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TINV00".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF01".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFCL11".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "LTPR11".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFFL11".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "LTPC11".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFPR11".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "LTCH11".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "LTCL11".
+ABC: Scl_LibertyReadGenlib() skipped sequential cell "DFPC11".
+ABC: Scl_LibertyReadGenlib() skipped three-state cell "TBUF00".
+ABC: Library "cp8d_core_typ" from "/labroot/OpenLane/designs/project_scl_cp8d/pri_enc_8to3/scripts/pdk_v1/digital_cp8d/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lib/cp8d_core_typ.lib" has 46 cells (13 skipped: 8 seq; 5 tri-state; 0 no func; 0 dont_use).  Time =     0.02 sec
+ABC: Memory =    2.54 MB. Time =     0.02 sec
+ABC: Gates with more than 2 outputs are not supported.
+ABC: Gates with more than 2 outputs are not supported.
+ABC: Warning: Detected 6 multi-output gates (for example, "ADR100").
+ABC: + read_constr -v /labroot/OpenLane/designs/project_scl_cp8d/pri_enc_8to3/scripts/abc.constr 
+ABC: Setting driving cell to be "INVR02".
+ABC: Setting output load to be 200.000000.
+ABC: + strash 
+ABC: + ifraig 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + retime -D 20000 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf -D 20000 
+ABC: + &put 
+ABC: + buffer 
+ABC: + upsize -D 20000 
+ABC: Current delay (4487.99 ps) does not exceed the target delay (20000.00 ps). Upsizing is not performed.
+ABC: + dnsize -D 20000 
+ABC: + stime -p 
+ABC: WireLoad = "none"  Gates =     18 ( 27.8 %)   Cap = 67.3 ff (  5.6 %)   Area =       29.97 ( 88.9 %)   Delay =  4487.99 ps  ( 22.2 %)               
+ABC: Path  0 --       5 : 0    3 pi     A =   0.00  Df = 366.1  -65.8 ps  S = 378.4 ps  Cin =  0.0 ff  Cout = 100.7 ff  Cmax =   0.0 ff  G =    0  
+ABC: Path  1 --      20 : 4    3 NOR400 A =   2.67  Df =1211.0  -84.3 ps  S = 640.5 ps  Cin = 50.6 ff  Cout =  62.6 ff  Cmax =  80.4 ff  G =  123  
+ABC: Path  2 --      21 : 3    1 AND300 A =   2.33  Df =2360.4 -304.8 ps  S = 358.6 ps  Cin = 16.0 ff  Cout =  24.7 ff  Cmax =  80.4 ff  G =  154  
+ABC: Path  3 --      22 : 3    1 ADNR00 A =   2.33  Df =2722.5 -323.6 ps  S = 453.2 ps  Cin = 23.9 ff  Cout =  23.3 ff  Cmax =  80.4 ff  G =   97  
+ABC: Path  4 --      24 : 3    1 ADNR00 A =   2.33  Df =4488.0 -432.0 ps  S =1453.9 ps  Cin = 23.9 ff  Cout = 200.0 ff  Cmax =  80.4 ff  G =  837  
+ABC: Start-point = pi4 (\d_in_q [4]).  End-point = po0 (\y_next [0]).
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+13.1.2. Re-integrating ABC results.
+ABC RESULTS:            ADNR00 cells:        3
+ABC RESULTS:            AND300 cells:        1
+ABC RESULTS:            INVR00 cells:        5
+ABC RESULTS:            NND200 cells:        1
+ABC RESULTS:            NOR200 cells:        2
+ABC RESULTS:            NOR201 cells:        2
+ABC RESULTS:            NOR300 cells:        1
+ABC RESULTS:            NOR400 cells:        1
+ABC RESULTS:            OR3100 cells:        1
+ABC RESULTS:            ORND00 cells:        1
+ABC RESULTS:        internal signals:       62
+ABC RESULTS:           input signals:        9
+ABC RESULTS:          output signals:        4
+Removing temp directory.
+
+14. Executing OPT pass (performing simple optimizations).
+
+14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pri_enc_8to3_logic.
+
+14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pri_enc_8to3_logic'.
+Removed a total of 0 cells.
+
+14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pri_enc_8to3_logic..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pri_enc_8to3_logic.
+Performed a total of 0 changes.
+
+14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pri_enc_8to3_logic'.
+Removed a total of 0 cells.
+
+14.6. Executing OPT_RMDFF pass (remove dff with constant values).
+
+14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pri_enc_8to3_logic..
+Removed 0 unused cells and 52 unused wires.
+<suppressed ~1 debug messages>
+
+14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pri_enc_8to3_logic.
+
+14.9. Finished OPT passes. (There is nothing left to do.)
+
+15. Executing SETUNDEF pass (replace undef values with defined constants).
+
+16. Executing HILOMAP pass (mapping to constant drivers).
+
+17. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pri_enc_8to3_logic..
+
+18. Executing Verilog backend.
+Dumping module `\pri_enc_8to3_logic'.
+
+19. Executing Liberty frontend.
+Imported 59 cell types from liberty file.
+
+20. Executing Verilog-2005 frontend: netlist/pri_enc_logic_syn.v
+Parsing Verilog input from `netlist/pri_enc_logic_syn.v' to AST representation.
+Generating RTLIL representation for module `\pri_enc_8to3_logic'.
+Successfully finished Verilog frontend.
+
+21. Executing Verilog-2005 frontend: scripts/pri_enc_core_buf_wrapper.v
+Parsing Verilog input from `scripts/pri_enc_core_buf_wrapper.v' to AST representation.
+Generating RTLIL representation for module `\pri_enc_8to3_core'.
+Successfully finished Verilog frontend.
+
+22. Executing HIERARCHY pass (managing design hierarchy).
+
+22.1. Analyzing design hierarchy..
+Top module:  \pri_enc_8to3_core
+Used module:     \pri_enc_8to3_logic
+
+22.2. Analyzing design hierarchy..
+Top module:  \pri_enc_8to3_core
+Used module:     \pri_enc_8to3_logic
+Removed 0 unused modules.
+
+23. Executing FLATTEN pass (flatten design).
+Using template pri_enc_8to3_logic for cells of type pri_enc_8to3_logic.
+<suppressed ~1 debug messages>
+No more expansions possible.
+Deleting now unused module pri_enc_8to3_logic.
+
+24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pri_enc_8to3_core..
+Removed 0 unused cells and 9 unused wires.
+<suppressed ~9 debug messages>
+
+25. Printing statistics.
+
+=== pri_enc_8to3_core ===
+
+   Number of wires:                 43
+   Number of wire bits:             65
+   Number of public wires:          43
+   Number of public wire bits:      65
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 41
+     ADNR00                          3
+     AND300                          1
+     DFCL11                         13
+     INVR00                         10
+     INVR05                          5
+     NND200                          1
+     NOR200                          2
+     NOR201                          2
+     NOR300                          1
+     NOR400                          1
+     OR3100                          1
+     ORND00                          1
+
+   Chip area for module '\pri_enc_8to3_core': 136.960000
+
+26. Executing Verilog backend.
+Dumping module `\pri_enc_8to3_core'.
+
+27. Executing Liberty frontend.
+Imported 59 cell types from liberty file.
+
+28. Executing Liberty frontend.
+Imported 22 cell types from liberty file.
+
+29. Executing Verilog-2005 frontend: netlist/pri_enc_core_syn.v
+Parsing Verilog input from `netlist/pri_enc_core_syn.v' to AST representation.
+Generating RTLIL representation for module `\pri_enc_8to3_core'.
+Successfully finished Verilog frontend.
+
+30. Executing Verilog-2005 frontend: scripts/pri_enc_8to3_pad_wrapper.v
+Parsing Verilog input from `scripts/pri_enc_8to3_pad_wrapper.v' to AST representation.
+Generating RTLIL representation for module `\pri_enc_8to3'.
+Successfully finished Verilog frontend.
+
+31. Executing HIERARCHY pass (managing design hierarchy).
+
+31.1. Analyzing design hierarchy..
+Top module:  \pri_enc_8to3
+Used module:     \pri_enc_8to3_core
+
+31.2. Analyzing design hierarchy..
+Top module:  \pri_enc_8to3
+Used module:     \pri_enc_8to3_core
+Removed 0 unused modules.
+
+32. Executing FLATTEN pass (flatten design).
+Using template pri_enc_8to3_core for cells of type pri_enc_8to3_core.
+<suppressed ~1 debug messages>
+No more expansions possible.
+Deleting now unused module pri_enc_8to3_core.
+
+33. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pri_enc_8to3..
+Removed 0 unused cells and 7 unused wires.
+<suppressed ~7 debug messages>
+
+34. Printing statistics.
+
+=== pri_enc_8to3 ===
+
+   Number of wires:                 50
+   Number of wire bits:             81
+   Number of public wires:          50
+   Number of public wire bits:      81
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 57
+     ADNR00                          3
+     AND300                          1
+     DFCL11                         13
+     INVR00                         10
+     INVR05                          5
+     NND200                          1
+     NOR200                          2
+     NOR201                          2
+     NOR300                          1
+     NOR400                          1
+     OR3100                          1
+     ORND00                          1
+     OTPD02                          5
+     SPAD00                         11
+
+   Chip area for module '\pri_enc_8to3': 2763.880000
+
+35. Executing Verilog backend.
+Dumping module `\pri_enc_8to3'.
+
+End of script. Logfile hash: fb70d804ec
+CPU: user 0.20s system 0.02s, MEM: 26.66 MB total, 16.70 MB resident
+Yosys 0.9 (git sha1 1979e0b, gcc 13.3.0-6ubuntu2~24.04.1 -fPIC -Os)
+Time spent: 31% 8x read_liberty (0 sec), 19% 2x stat (0 sec), ...

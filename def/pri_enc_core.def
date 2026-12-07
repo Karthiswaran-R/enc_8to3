@@ -1,0 +1,573 @@
+VERSION 5.8 ;
+DIVIDERCHAR "/" ;
+BUSBITCHARS "[]" ;
+DESIGN pri_enc_8to3_core ;
+UNITS DISTANCE MICRONS 1000 ;
+DIEAREA ( 0 0 ) ( 2340000 2340000 ) ;
+ROW ROW_0 CORE 912600 988650 N DO 132 BY 1 STEP 3900 0 ;
+ROW ROW_2 CORE 912600 1039350 N DO 132 BY 1 STEP 3900 0 ;
+ROW ROW_4 CORE 912600 1090050 N DO 132 BY 1 STEP 3900 0 ;
+ROW ROW_6 CORE 912600 1140750 N DO 132 BY 1 STEP 3900 0 ;
+ROW ROW_8 CORE 912600 1191450 N DO 132 BY 1 STEP 3900 0 ;
+ROW ROW_10 CORE 912600 1242150 N DO 132 BY 1 STEP 3900 0 ;
+ROW ROW_12 CORE 912600 1292850 N DO 132 BY 1 STEP 3900 0 ;
+ROW ROW_14 CORE 912600 1343550 N DO 132 BY 1 STEP 3900 0 ;
+TRACKS X 3700 DO 632 STEP 3700 LAYER metal1 ;
+TRACKS Y 3700 DO 632 STEP 3700 LAYER metal1 ;
+TRACKS X 1950 DO 600 STEP 3900 LAYER metal2 ;
+TRACKS Y 3900 DO 599 STEP 3900 LAYER metal2 ;
+GCELLGRID X 0 DO 40 STEP 58500 ;
+GCELLGRID Y 0 DO 40 STEP 58500 ;
+VIAS 4 ;
+    - via1_2_21000_21000_7_7_3000_3000 + VIARULE viaSP21 + CUTSIZE 1500 1500  + LAYERS metal1 via metal2  + CUTSPACING 1500 1500  + ENCLOSURE 0 750 750 0  + ROWCOL 7 7  ;
+    - via1_2_21000_7000_2_7_3000_3000 + VIARULE viaSP21 + CUTSIZE 1500 1500  + LAYERS metal1 via metal2  + CUTSPACING 1500 1500  + ENCLOSURE 0 1250 750 0  + ROWCOL 2 7  ;
+    - via1_2_12000_21000_7_4_3000_3000 + VIARULE viaSP21 + CUTSIZE 1500 1500  + LAYERS metal1 via metal2  + CUTSPACING 1500 1500  + ENCLOSURE 0 750 750 0  + ROWCOL 7 4  ;
+    - via1_2_12000_7000_2_4_3000_3000 + VIARULE viaSP21 + CUTSIZE 1500 1500  + LAYERS metal1 via metal2  + CUTSPACING 1500 1500  + ENCLOSURE 0 1250 750 0  + ROWCOL 2 4  ;
+END VIAS
+NONDEFAULTRULES 1 ;
+    - CTS_NDR_0
+      + LAYER metal1 WIDTH 1700 SPACING 4000
+      + LAYER metal2 WIDTH 2000 SPACING 3800
+    ;
+END NONDEFAULTRULES
+COMPONENTS 142 ;
+    - FILLER0_0 FILLER6 + SOURCE DIST + PLACED ( 912600 988650 ) N ;
+    - FILLER0_126 FILLER4 + SOURCE DIST + PLACED ( 1404000 988650 ) N ;
+    - FILLER0_130 FILLER5 + SOURCE DIST + PLACED ( 1419600 988650 ) N ;
+    - FILLER0_23 FILLER5 + SOURCE DIST + PLACED ( 1002300 988650 ) N ;
+    - FILLER0_25 FILLER6 + SOURCE DIST + PLACED ( 1010100 988650 ) N ;
+    - FILLER0_48 FILLER3 + SOURCE DIST + PLACED ( 1099800 988650 ) N ;
+    - FILLER0_56 FILLER4 + SOURCE DIST + PLACED ( 1131000 988650 ) N ;
+    - FILLER0_60 FILLER6 + SOURCE DIST + PLACED ( 1146600 988650 ) N ;
+    - FILLER0_71 FILLER6 + SOURCE DIST + PLACED ( 1189500 988650 ) N ;
+    - FILLER0_94 FILLER4 + SOURCE DIST + PLACED ( 1279200 988650 ) N ;
+    - FILLER0_98 FILLER5 + SOURCE DIST + PLACED ( 1294800 988650 ) N ;
+    - FILLER10_0 FILLER4 + SOURCE DIST + PLACED ( 912600 1242150 ) N ;
+    - FILLER10_116 FILLER5 + SOURCE DIST + PLACED ( 1365000 1242150 ) N ;
+    - FILLER10_125 FILLER4 + SOURCE DIST + PLACED ( 1400100 1242150 ) N ;
+    - FILLER10_129 FILLER5 + SOURCE DIST + PLACED ( 1415700 1242150 ) N ;
+    - FILLER10_131 FILLER6 + SOURCE DIST + PLACED ( 1423500 1242150 ) N ;
+    - FILLER10_29 FILLER2 + SOURCE DIST + PLACED ( 1025700 1242150 ) N ;
+    - FILLER10_4 FILLER5 + SOURCE DIST + PLACED ( 928200 1242150 ) N ;
+    - FILLER10_45 FILLER3 + SOURCE DIST + PLACED ( 1088100 1242150 ) N ;
+    - FILLER10_53 FILLER5 + SOURCE DIST + PLACED ( 1119300 1242150 ) N ;
+    - FILLER10_55 FILLER6 + SOURCE DIST + PLACED ( 1127100 1242150 ) N ;
+    - FILLER10_6 FILLER6 + SOURCE DIST + PLACED ( 936000 1242150 ) N ;
+    - FILLER10_60 FILLER6 + SOURCE DIST + PLACED ( 1146600 1242150 ) N ;
+    - FILLER10_71 FILLER3 + SOURCE DIST + PLACED ( 1189500 1242150 ) N ;
+    - FILLER10_79 FILLER4 + SOURCE DIST + PLACED ( 1220700 1242150 ) N ;
+    - FILLER10_87 FILLER4 + SOURCE DIST + PLACED ( 1251900 1242150 ) N ;
+    - FILLER10_91 FILLER5 + SOURCE DIST + PLACED ( 1267500 1242150 ) N ;
+    - FILLER10_93 FILLER6 + SOURCE DIST + PLACED ( 1275300 1242150 ) N ;
+    - FILLER12_0 FILLER1 + SOURCE DIST + PLACED ( 912600 1292850 ) N ;
+    - FILLER12_104 FILLER4 + SOURCE DIST + PLACED ( 1318200 1292850 ) N ;
+    - FILLER12_108 FILLER5 + SOURCE DIST + PLACED ( 1333800 1292850 ) N ;
+    - FILLER12_116 FILLER5 + SOURCE DIST + PLACED ( 1365000 1292850 ) N ;
+    - FILLER12_126 FILLER4 + SOURCE DIST + PLACED ( 1404000 1292850 ) N ;
+    - FILLER12_130 FILLER5 + SOURCE DIST + PLACED ( 1419600 1292850 ) N ;
+    - FILLER12_32 FILLER2 + SOURCE DIST + PLACED ( 1037400 1292850 ) N ;
+    - FILLER12_48 FILLER3 + SOURCE DIST + PLACED ( 1099800 1292850 ) N ;
+    - FILLER12_56 FILLER4 + SOURCE DIST + PLACED ( 1131000 1292850 ) N ;
+    - FILLER12_60 FILLER6 + SOURCE DIST + PLACED ( 1146600 1292850 ) N ;
+    - FILLER12_71 FILLER5 + SOURCE DIST + PLACED ( 1189500 1292850 ) N ;
+    - FILLER12_73 FILLER6 + SOURCE DIST + PLACED ( 1197300 1292850 ) N ;
+    - FILLER12_96 FILLER3 + SOURCE DIST + PLACED ( 1287000 1292850 ) N ;
+    - FILLER14_0 FILLER1 + SOURCE DIST + PLACED ( 912600 1343550 ) N ;
+    - FILLER14_103 FILLER2 + SOURCE DIST + PLACED ( 1314300 1343550 ) N ;
+    - FILLER14_119 FILLER3 + SOURCE DIST + PLACED ( 1376700 1343550 ) N ;
+    - FILLER14_127 FILLER4 + SOURCE DIST + PLACED ( 1407900 1343550 ) N ;
+    - FILLER14_131 FILLER6 + SOURCE DIST + PLACED ( 1423500 1343550 ) N ;
+    - FILLER14_32 FILLER2 + SOURCE DIST + PLACED ( 1037400 1343550 ) N ;
+    - FILLER14_48 FILLER3 + SOURCE DIST + PLACED ( 1099800 1343550 ) N ;
+    - FILLER14_56 FILLER4 + SOURCE DIST + PLACED ( 1131000 1343550 ) N ;
+    - FILLER14_60 FILLER6 + SOURCE DIST + PLACED ( 1146600 1343550 ) N ;
+    - FILLER14_71 FILLER1 + SOURCE DIST + PLACED ( 1189500 1343550 ) N ;
+    - FILLER2_0 FILLER1 + SOURCE DIST + PLACED ( 912600 1039350 ) N ;
+    - FILLER2_103 FILLER6 + SOURCE DIST + PLACED ( 1314300 1039350 ) N ;
+    - FILLER2_126 FILLER4 + SOURCE DIST + PLACED ( 1404000 1039350 ) N ;
+    - FILLER2_130 FILLER5 + SOURCE DIST + PLACED ( 1419600 1039350 ) N ;
+    - FILLER2_32 FILLER3 + SOURCE DIST + PLACED ( 1037400 1039350 ) N ;
+    - FILLER2_44 FILLER4 + SOURCE DIST + PLACED ( 1084200 1039350 ) N ;
+    - FILLER2_60 FILLER6 + SOURCE DIST + PLACED ( 1146600 1039350 ) N ;
+    - FILLER2_71 FILLER1 + SOURCE DIST + PLACED ( 1189500 1039350 ) N ;
+    - FILLER4_0 FILLER6 + SOURCE DIST + PLACED ( 912600 1090050 ) N ;
+    - FILLER4_125 FILLER4 + SOURCE DIST + PLACED ( 1400100 1090050 ) N ;
+    - FILLER4_129 FILLER5 + SOURCE DIST + PLACED ( 1415700 1090050 ) N ;
+    - FILLER4_131 FILLER6 + SOURCE DIST + PLACED ( 1423500 1090050 ) N ;
+    - FILLER4_23 FILLER5 + SOURCE DIST + PLACED ( 1002300 1090050 ) N ;
+    - FILLER4_54 FILLER4 + SOURCE DIST + PLACED ( 1123200 1090050 ) N ;
+    - FILLER4_58 FILLER5 + SOURCE DIST + PLACED ( 1138800 1090050 ) N ;
+    - FILLER4_60 FILLER6 + SOURCE DIST + PLACED ( 1146600 1090050 ) N ;
+    - FILLER4_82 FILLER6 + SOURCE DIST + PLACED ( 1232400 1090050 ) N ;
+    - FILLER4_98 FILLER5 + SOURCE DIST + PLACED ( 1294800 1090050 ) N ;
+    - FILLER6_0 FILLER1 + SOURCE DIST + PLACED ( 912600 1140750 ) N ;
+    - FILLER6_106 FILLER3 + SOURCE DIST + PLACED ( 1326000 1140750 ) N ;
+    - FILLER6_114 FILLER4 + SOURCE DIST + PLACED ( 1357200 1140750 ) N ;
+    - FILLER6_122 FILLER3 + SOURCE DIST + PLACED ( 1388400 1140750 ) N ;
+    - FILLER6_130 FILLER5 + SOURCE DIST + PLACED ( 1419600 1140750 ) N ;
+    - FILLER6_32 FILLER3 + SOURCE DIST + PLACED ( 1037400 1140750 ) N ;
+    - FILLER6_40 FILLER4 + SOURCE DIST + PLACED ( 1068600 1140750 ) N ;
+    - FILLER6_44 FILLER5 + SOURCE DIST + PLACED ( 1084200 1140750 ) N ;
+    - FILLER6_49 FILLER6 + SOURCE DIST + PLACED ( 1103700 1140750 ) N ;
+    - FILLER6_58 FILLER5 + SOURCE DIST + PLACED ( 1138800 1140750 ) N ;
+    - FILLER6_60 FILLER6 + SOURCE DIST + PLACED ( 1146600 1140750 ) N ;
+    - FILLER6_74 FILLER4 + SOURCE DIST + PLACED ( 1201200 1140750 ) N ;
+    - FILLER6_78 FILLER6 + SOURCE DIST + PLACED ( 1216800 1140750 ) N ;
+    - FILLER6_90 FILLER2 + SOURCE DIST + PLACED ( 1263600 1140750 ) N ;
+    - FILLER8_0 FILLER4 + SOURCE DIST + PLACED ( 912600 1191450 ) N ;
+    - FILLER8_100 FILLER6 + SOURCE DIST + PLACED ( 1302600 1191450 ) N ;
+    - FILLER8_126 FILLER4 + SOURCE DIST + PLACED ( 1404000 1191450 ) N ;
+    - FILLER8_130 FILLER5 + SOURCE DIST + PLACED ( 1419600 1191450 ) N ;
+    - FILLER8_27 FILLER3 + SOURCE DIST + PLACED ( 1017900 1191450 ) N ;
+    - FILLER8_35 FILLER6 + SOURCE DIST + PLACED ( 1049100 1191450 ) N ;
+    - FILLER8_4 FILLER6 + SOURCE DIST + PLACED ( 928200 1191450 ) N ;
+    - FILLER8_53 FILLER3 + SOURCE DIST + PLACED ( 1119300 1191450 ) N ;
+    - FILLER8_78 FILLER5 + SOURCE DIST + PLACED ( 1216800 1191450 ) N ;
+    - FILLER8_80 FILLER6 + SOURCE DIST + PLACED ( 1224600 1191450 ) N ;
+    - FILLER8_88 FILLER3 + SOURCE DIST + PLACED ( 1255800 1191450 ) N ;
+    - FILLER8_96 FILLER4 + SOURCE DIST + PLACED ( 1287000 1191450 ) N ;
+    - clkbuf_0_clk INVR04 + SOURCE TIMING + PLACED ( 1123200 1140750 ) N ;
+    - clkbuf_1_0__f_clk INVR04 + SOURCE TIMING + PLACED ( 1021800 1090050 ) N ;
+    - clkbuf_1_1__f_clk INVR04 + SOURCE TIMING + PLACED ( 1232400 1140750 ) N ;
+    - clkload0 INVR00 + SOURCE TIMING + PLACED ( 1010100 1090050 ) N ;
+    - max_cap1 BUFF00 + SOURCE TIMING + PLACED ( 1248000 1140750 ) N ;
+    - max_cap2 BUFF00 + SOURCE TIMING + PLACED ( 1107600 1140750 ) N ;
+    - u_drv0_gs INVR00 + PLACED ( 1341600 1292850 ) N ;
+    - u_drv0_valid INVR00 + PLACED ( 1353300 1292850 ) N ;
+    - u_drv0_y0 INVR00 + PLACED ( 1392300 1191450 ) N ;
+    - u_drv0_y1 INVR00 + PLACED ( 1388400 1090050 ) N ;
+    - u_drv0_y2 INVR00 + PLACED ( 1388400 1242150 ) N ;
+    - u_drv1_gs INVR05 + PLACED ( 1388400 1292850 ) N ;
+    - u_drv1_valid INVR05 + PLACED ( 1372800 1292850 ) N ;
+    - u_drv1_y0 INVR05 + PLACED ( 1372800 1140750 ) N ;
+    - u_drv1_y1 INVR05 + PLACED ( 1388400 988650 ) N ;
+    - u_drv1_y2 INVR05 + PLACED ( 1372800 1242150 ) N ;
+    - u_logic__27_ INVR00 + PLACED ( 1220700 1140750 ) N ;
+    - u_logic__28_ INVR00 + PLACED ( 1189500 1140750 ) N ;
+    - u_logic__29_ INVR00 + PLACED ( 1111500 1039350 ) N ;
+    - u_logic__30_ INVR00 + PLACED ( 1099800 1039350 ) N ;
+    - u_logic__31_ ORND00 + PLACED ( 1123200 1039350 ) N ;
+    - u_logic__32_ NOR200 + PLACED ( 1068600 1039350 ) N ;
+    - u_logic__33_ NOR400 + PLACED ( 1263600 1090050 ) N ;
+    - u_logic__34_ AND300 + PLACED ( 1092000 1191450 ) N ;
+    - u_logic__35_ ADNR00 + PLACED ( 1189500 1191450 ) N ;
+    - u_logic__36_ INVR00 + PLACED ( 1092000 1140750 ) N ;
+    - u_logic__37_ ADNR00 + PLACED ( 1228500 1191450 ) N ;
+    - u_logic__38_ NOR200 + PLACED ( 1216800 1090050 ) N ;
+    - u_logic__39_ OR3100 + PLACED ( 1189500 1090050 ) N ;
+    - u_logic__40_ ADNR00 + PLACED ( 1236300 1090050 ) N ;
+    - u_logic__41_ NOR201 + PLACED ( 1236300 1242150 ) N ;
+    - u_logic__42_ NND200 + PLACED ( 1053000 1191450 ) N ;
+    - u_logic__43_ NOR300 + PLACED ( 1068600 1191450 ) N ;
+    - u_logic__44_ NOR201 + PLACED ( 1131000 1242150 ) N ;
+    - u_logic__45_ DFCL11 + PLACED ( 1201200 1292850 ) N ;
+    - u_logic__46_ DFCL11 + PLACED ( 1306500 1191450 ) N ;
+    - u_logic__47_ DFCL11 + PLACED ( 1302600 1090050 ) N ;
+    - u_logic__48_ DFCL11 + PLACED ( 1279200 1242150 ) N ;
+    - u_logic__49_ DFCL11 + PLACED ( 1037400 1090050 ) N ;
+    - u_logic__50_ DFCL11 + PLACED ( 939900 1242150 ) N ;
+    - u_logic__51_ DFCL11 + PLACED ( 932100 1191450 ) N ;
+    - u_logic__52_ DFCL11 + PLACED ( 916500 988650 ) N ;
+    - u_logic__53_ DFCL11 + PLACED ( 1014000 988650 ) N ;
+    - u_logic__54_ DFCL11 + PLACED ( 1193400 988650 ) N ;
+    - u_logic__55_ DFCL11 + PLACED ( 1302600 988650 ) N ;
+    - u_logic__56_ DFCL11 + PLACED ( 1318200 1039350 ) N ;
+    - u_logic__57_ DFCL11 + PLACED ( 916500 1090050 ) N ;
+END COMPONENTS
+PINS 18 ;
+    - GROUND + NET GROUND + SPECIAL + DIRECTION INOUT + USE GROUND
+      + PORT
+        + LAYER metal2 ( -6000 -263125 ) ( 6000 263125 )
+        + LAYER metal2 ( 297900 -236125 ) ( 318900 236125 )
+        + LAYER metal2 ( -287900 -236125 ) ( -266900 236125 )
+        + FIXED ( 1154500 1178775 ) N ;
+    - VDD + NET VDD + SPECIAL + DIRECTION INOUT + USE POWER
+      + PORT
+        + LAYER metal2 ( -6000 -263125 ) ( 6000 263125 )
+        + LAYER metal2 ( 306900 -263125 ) ( 327900 263125 )
+        + LAYER metal2 ( -332900 -263125 ) ( -311900 263125 )
+        + FIXED ( 1172500 1178775 ) N ;
+    - clk + NET clk + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -1250 -2500 ) ( 1250 2500 )
+        + FIXED ( 891150 2337500 ) N ;
+    - d_in[0] + NET d_in[0] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -1250 -2500 ) ( 1250 2500 )
+        + FIXED ( 189150 2500 ) N ;
+    - d_in[1] + NET d_in[1] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -1250 -2500 ) ( 1250 2500 )
+        + FIXED ( 540150 2500 ) N ;
+    - d_in[2] + NET d_in[2] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -1250 -2500 ) ( 1250 2500 )
+        + FIXED ( 891150 2500 ) N ;
+    - d_in[3] + NET d_in[3] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -1250 -2500 ) ( 1250 2500 )
+        + FIXED ( 1242150 2500 ) N ;
+    - d_in[4] + NET d_in[4] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -1250 -2500 ) ( 1250 2500 )
+        + FIXED ( 1589250 2500 ) N ;
+    - d_in[5] + NET d_in[5] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -1250 -2500 ) ( 1250 2500 )
+        + FIXED ( 1940250 2500 ) N ;
+    - d_in[6] + NET d_in[6] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -1250 -2500 ) ( 1250 2500 )
+        + FIXED ( 2291250 2500 ) N ;
+    - d_in[7] + NET d_in[7] + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal1 ( -2500 -1250 ) ( 2500 1250 )
+        + FIXED ( 2500 192400 ) N ;
+    - en + NET en + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal1 ( -2500 -1250 ) ( 2500 1250 )
+        + FIXED ( 2500 540200 ) N ;
+    - gs + NET gs + DIRECTION OUTPUT + USE SIGNAL
+      + PORT
+        + LAYER metal1 ( -2500 -1250 ) ( 2500 1250 )
+        + FIXED ( 2337500 2142300 ) N ;
+    - rst_n + NET rst_n + DIRECTION INPUT + USE SIGNAL
+      + PORT
+        + LAYER metal2 ( -1250 -2500 ) ( 1250 2500 )
+        + FIXED ( 189150 2337500 ) N ;
+    - valid + NET valid + DIRECTION OUTPUT + USE SIGNAL
+      + PORT
+        + LAYER metal1 ( -2500 -1250 ) ( 2500 1250 )
+        + FIXED ( 2337500 1794500 ) N ;
+    - y[0] + NET y[0] + DIRECTION OUTPUT + USE SIGNAL
+      + PORT
+        + LAYER metal1 ( -2500 -1250 ) ( 2500 1250 )
+        + FIXED ( 2337500 203500 ) N ;
+    - y[1] + NET y[1] + DIRECTION OUTPUT + USE SIGNAL
+      + PORT
+        + LAYER metal1 ( -2500 -1250 ) ( 2500 1250 )
+        + FIXED ( 2337500 551300 ) N ;
+    - y[2] + NET y[2] + DIRECTION OUTPUT + USE SIGNAL
+      + PORT
+        + LAYER metal1 ( -2500 -1250 ) ( 2500 1250 )
+        + FIXED ( 2337500 1254300 ) N ;
+END PINS
+BLOCKAGES 1 ;
+    - PLACEMENT RECT ( 1150500 988650 ) ( 1189500 1368900 ) ;
+END BLOCKAGES
+SPECIALNETS 2 ;
+    - GROUND ( PIN GROUND ) ( clkload0 GROUND ) ( clkbuf_1_1__f_clk GROUND ) ( clkbuf_1_0__f_clk GROUND ) ( clkbuf_0_clk GROUND ) ( max_cap2 GROUND ) ( max_cap1 GROUND )
+      ( u_logic__57_ GROUND ) ( u_logic__56_ GROUND ) ( u_logic__55_ GROUND ) ( u_logic__54_ GROUND ) ( u_logic__53_ GROUND ) ( u_logic__52_ GROUND ) ( u_logic__51_ GROUND ) ( u_logic__50_ GROUND )
+      ( u_logic__49_ GROUND ) ( u_logic__48_ GROUND ) ( u_logic__47_ GROUND ) ( u_logic__46_ GROUND ) ( u_logic__45_ GROUND ) ( u_logic__44_ GROUND ) ( u_logic__43_ GROUND ) ( u_logic__42_ GROUND )
+      ( u_logic__41_ GROUND ) ( u_logic__40_ GROUND ) ( u_logic__39_ GROUND ) ( u_logic__38_ GROUND ) ( u_logic__37_ GROUND ) ( u_logic__36_ GROUND ) ( u_logic__35_ GROUND ) ( u_logic__34_ GROUND )
+      ( u_logic__33_ GROUND ) ( u_logic__32_ GROUND ) ( u_logic__31_ GROUND ) ( u_logic__30_ GROUND ) ( u_logic__29_ GROUND ) ( u_logic__28_ GROUND ) ( u_logic__27_ GROUND ) ( u_drv1_y2 GROUND )
+      ( u_drv1_y1 GROUND ) ( u_drv1_y0 GROUND ) ( u_drv1_valid GROUND ) ( u_drv1_gs GROUND ) ( u_drv0_y2 GROUND ) ( u_drv0_y1 GROUND ) ( u_drv0_y0 GROUND ) ( u_drv0_valid GROUND )
+      ( u_drv0_gs GROUND ) + USE GROUND
+      + ROUTED metal2 21000 + SHAPE STRIPE ( 1462900 770000 ) ( 1462900 963650 )
+      NEW metal2 20000 + SHAPE STRIPE ( 1452400 780000 ) ( 2340000 780000 )
+      NEW metal2 21000 + SHAPE STRIPE ( 877100 1393900 ) ( 877100 1520000 )
+      NEW metal2 20000 + SHAPE STRIPE ( 0 1510000 ) ( 887600 1510000 )
+      NEW metal2 12000 + SHAPE STRIPE ( 1154500 915650 ) ( 1154500 1441900 )
+      NEW metal1 7000 + SHAPE FOLLOWPIN ( 866600 1343550 ) ( 1473400 1343550 )
+      NEW metal1 7000 + SHAPE FOLLOWPIN ( 866600 1292850 ) ( 1473400 1292850 )
+      NEW metal1 7000 + SHAPE FOLLOWPIN ( 866600 1242150 ) ( 1473400 1242150 )
+      NEW metal1 7000 + SHAPE FOLLOWPIN ( 866600 1191450 ) ( 1473400 1191450 )
+      NEW metal1 7000 + SHAPE FOLLOWPIN ( 866600 1140750 ) ( 1473400 1140750 )
+      NEW metal1 7000 + SHAPE FOLLOWPIN ( 866600 1090050 ) ( 1473400 1090050 )
+      NEW metal1 7000 + SHAPE FOLLOWPIN ( 866600 1039350 ) ( 1473400 1039350 )
+      NEW metal1 7000 + SHAPE FOLLOWPIN ( 866600 988650 ) ( 1473400 988650 )
+      NEW metal2 21000 + SHAPE RING ( 1462900 942650 ) ( 1462900 1414900 )
+      NEW metal2 21000 + SHAPE RING ( 877100 942650 ) ( 877100 1414900 )
+      NEW metal1 21000 + SHAPE RING ( 866600 1404400 ) ( 1473400 1404400 )
+      NEW metal1 21000 + SHAPE RING ( 866600 953150 ) ( 1473400 953150 )
+      NEW metal1 0 + SHAPE RING ( 1462900 1404400 ) via1_2_21000_21000_7_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1462900 1343550 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1462900 1292850 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1462900 1242150 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1462900 1191450 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1462900 1140750 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1462900 1090050 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1462900 1039350 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1462900 988650 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE RING ( 1462900 953150 ) via1_2_21000_21000_7_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1154500 1404400 ) via1_2_12000_21000_7_4_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1154500 1343550 ) via1_2_12000_7000_2_4_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1154500 1292850 ) via1_2_12000_7000_2_4_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1154500 1242150 ) via1_2_12000_7000_2_4_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1154500 1191450 ) via1_2_12000_7000_2_4_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1154500 1140750 ) via1_2_12000_7000_2_4_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1154500 1090050 ) via1_2_12000_7000_2_4_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1154500 1039350 ) via1_2_12000_7000_2_4_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1154500 988650 ) via1_2_12000_7000_2_4_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1154500 953150 ) via1_2_12000_21000_7_4_3000_3000
+      NEW metal1 0 + SHAPE RING ( 877100 1404400 ) via1_2_21000_21000_7_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 877100 1343550 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 877100 1292850 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 877100 1242150 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 877100 1191450 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 877100 1140750 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 877100 1090050 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 877100 1039350 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 877100 988650 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE RING ( 877100 953150 ) via1_2_21000_21000_7_7_3000_3000 ;
+    - VDD ( PIN VDD ) ( clkload0 VDD ) ( clkbuf_1_1__f_clk VDD ) ( clkbuf_1_0__f_clk VDD ) ( clkbuf_0_clk VDD ) ( max_cap2 VDD ) ( max_cap1 VDD )
+      ( u_logic__57_ VDD ) ( u_logic__56_ VDD ) ( u_logic__55_ VDD ) ( u_logic__54_ VDD ) ( u_logic__53_ VDD ) ( u_logic__52_ VDD ) ( u_logic__51_ VDD ) ( u_logic__50_ VDD )
+      ( u_logic__49_ VDD ) ( u_logic__48_ VDD ) ( u_logic__47_ VDD ) ( u_logic__46_ VDD ) ( u_logic__45_ VDD ) ( u_logic__44_ VDD ) ( u_logic__43_ VDD ) ( u_logic__42_ VDD )
+      ( u_logic__41_ VDD ) ( u_logic__40_ VDD ) ( u_logic__39_ VDD ) ( u_logic__38_ VDD ) ( u_logic__37_ VDD ) ( u_logic__36_ VDD ) ( u_logic__35_ VDD ) ( u_logic__34_ VDD )
+      ( u_logic__33_ VDD ) ( u_logic__32_ VDD ) ( u_logic__31_ VDD ) ( u_logic__30_ VDD ) ( u_logic__29_ VDD ) ( u_logic__28_ VDD ) ( u_logic__27_ VDD ) ( u_drv1_y2 VDD )
+      ( u_drv1_y1 VDD ) ( u_drv1_y0 VDD ) ( u_drv1_valid VDD ) ( u_drv1_gs VDD ) ( u_drv0_y2 VDD ) ( u_drv0_y1 VDD ) ( u_drv0_y0 VDD ) ( u_drv0_valid VDD )
+      ( u_drv0_gs VDD ) + USE POWER
+      + ROUTED metal2 21000 + SHAPE STRIPE ( 1489900 1420900 ) ( 1489900 1520000 )
+      NEW metal2 20000 + SHAPE STRIPE ( 1479400 1510000 ) ( 2340000 1510000 )
+      NEW metal2 21000 + SHAPE STRIPE ( 850100 770000 ) ( 850100 936650 )
+      NEW metal2 20000 + SHAPE STRIPE ( 0 780000 ) ( 860600 780000 )
+      NEW metal2 12000 + SHAPE STRIPE ( 1172500 915650 ) ( 1172500 1441900 )
+      NEW metal1 7000 + SHAPE FOLLOWPIN ( 839600 1368900 ) ( 1500400 1368900 )
+      NEW metal1 7000 + SHAPE FOLLOWPIN ( 839600 1318200 ) ( 1500400 1318200 )
+      NEW metal1 7000 + SHAPE FOLLOWPIN ( 839600 1267500 ) ( 1500400 1267500 )
+      NEW metal1 7000 + SHAPE FOLLOWPIN ( 839600 1216800 ) ( 1500400 1216800 )
+      NEW metal1 7000 + SHAPE FOLLOWPIN ( 839600 1166100 ) ( 1500400 1166100 )
+      NEW metal1 7000 + SHAPE FOLLOWPIN ( 839600 1115400 ) ( 1500400 1115400 )
+      NEW metal1 7000 + SHAPE FOLLOWPIN ( 839600 1064700 ) ( 1500400 1064700 )
+      NEW metal1 7000 + SHAPE FOLLOWPIN ( 839600 1014000 ) ( 1500400 1014000 )
+      NEW metal2 21000 + SHAPE RING ( 1489900 915650 ) ( 1489900 1441900 )
+      NEW metal2 21000 + SHAPE RING ( 850100 915650 ) ( 850100 1441900 )
+      NEW metal1 21000 + SHAPE RING ( 839600 1431400 ) ( 1500400 1431400 )
+      NEW metal1 21000 + SHAPE RING ( 839600 926150 ) ( 1500400 926150 )
+      NEW metal1 0 + SHAPE RING ( 1489900 1431400 ) via1_2_21000_21000_7_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1489900 1368900 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1489900 1318200 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1489900 1267500 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1489900 1216800 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1489900 1166100 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1489900 1115400 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1489900 1064700 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1489900 1014000 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE RING ( 1489900 926150 ) via1_2_21000_21000_7_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1172500 1431400 ) via1_2_12000_21000_7_4_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1172500 1368900 ) via1_2_12000_7000_2_4_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1172500 1318200 ) via1_2_12000_7000_2_4_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1172500 1267500 ) via1_2_12000_7000_2_4_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1172500 1216800 ) via1_2_12000_7000_2_4_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1172500 1166100 ) via1_2_12000_7000_2_4_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1172500 1115400 ) via1_2_12000_7000_2_4_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1172500 1064700 ) via1_2_12000_7000_2_4_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1172500 1014000 ) via1_2_12000_7000_2_4_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 1172500 926150 ) via1_2_12000_21000_7_4_3000_3000
+      NEW metal1 0 + SHAPE RING ( 850100 1431400 ) via1_2_21000_21000_7_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 850100 1368900 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 850100 1318200 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 850100 1267500 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 850100 1216800 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 850100 1166100 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 850100 1115400 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 850100 1064700 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE STRIPE ( 850100 1014000 ) via1_2_21000_7000_2_7_3000_3000
+      NEW metal1 0 + SHAPE RING ( 850100 926150 ) via1_2_21000_21000_7_7_3000_3000 ;
+END SPECIALNETS
+NETS 70 ;
+    - clk ( PIN clk ) ( clkbuf_0_clk IN1 ) + USE CLOCK + NONDEFAULTRULE CTS_NDR_0
+      + ROUTED metal2 ( 891150 2338400 0 ) ( * 1930500 ) ( 895050 * ) ( * 1332000 ) M2_M1 ( 1125150 * ) M2_M1
+     ( * 1165500 )
+      NEW metal2 TAPER ( 1125150 1165500 ) ( * 1150700 0 ) ;
+    - clknet_0_clk ( clkbuf_1_1__f_clk IN1 ) ( clkbuf_1_0__f_clk IN1 ) ( clkbuf_0_clk OUT1 ) + USE CLOCK + NONDEFAULTRULE CTS_NDR_0
+      + ROUTED metal2 TAPER ( 1136850 1150600 0 ) ( * 1135900 )
+      NEW metal2 ( 1136850 1135900 ) ( * 1128500 ) ( * 1117400 ) ( 1109550 * ) ( * 1124800 ) M2_M1 ( 1023750 * )
+     M2_M1 ( * 1117400 )
+      NEW metal2 TAPER ( 1023750 1117400 ) ( * 1100750 0 )
+      NEW metal2 ( 1136850 1128500 ) ( 1138100 * ) M2_M1 ( 1234350 * ) M2_M1 ( * 1135900 )
+      NEW metal2 TAPER ( 1234350 1135900 ) ( * 1150300 0 ) ;
+    - clknet_1_0__leaf_clk ( clkload0 IN1 ) ( u_logic__49_ C ) ( u_logic__50_ C ) ( u_logic__51_ C ) ( u_logic__52_ C ) ( u_logic__53_ C ) ( u_logic__57_ C )
+      ( clkbuf_1_0__f_clk OUT1 ) + USE CLOCK
+      + ROUTED metal2 ( 1035450 1098900 0 ) ( * 1084100 ) M2_M1 ( 1012050 * ) M2_M1 ( * 1054500 ) ( * 1001200 )
+     ( 1019200 * 0 )
+      NEW metal2 ( 1012050 1054500 ) M2_M1 ( 922350 * ) M2_M1 ( * 1001200 0 )
+      NEW metal2 ( 922350 1054500 ) ( * 1102600 0 ) ( * 1111500 ) ( 937950 * ) ( * 1204000 0 )
+      NEW metal2 ( 937950 1204200 ) ( * 1204350 0 )
+      NEW metal2 ( 937950 1204200 ) ( 941850 * ) ( * 1254300 ) ( 945100 * 0 )
+      NEW metal2 ( 1012050 1084100 ) ( * 1098900 0 )
+      NEW metal2 ( 1035450 1100600 ) ( * 1100750 0 )
+      NEW metal2 ( 1035450 1100600 ) ( 1043250 * ) ( * 1102600 0 ) ;
+    - clknet_1_1__leaf_clk ( u_logic__45_ C ) ( u_logic__46_ C ) ( u_logic__47_ C ) ( u_logic__48_ C ) ( u_logic__54_ C ) ( u_logic__55_ C ) ( u_logic__56_ C )
+      ( clkbuf_1_1__f_clk OUT1 ) + USE CLOCK
+      + ROUTED metal2 ( 1246050 1150600 0 ) ( * 1132200 ) M2_M1 ( 1285050 * ) M2_M1 ( * 1204350 ) ( * 1252700 )
+     ( 1287000 * ) ( * 1254700 ) ( 1285050 * 0 ) ( * 1276500 ) M2_M1 ( 1210950 * ) M2_M1 ( * 1305400 )
+     ( 1207050 * 0 )
+      NEW metal2 ( 1285050 1204350 ) ( 1311700 * 0 )
+      NEW metal1 ( 1285050 1132200 ) ( 1308450 * ) M2_M1 ( * 1102600 0 ) ( 1312350 * ) ( * 1051900 ) ( 1308450 * )
+     ( * 1021200 ) ( * 1001200 0 )
+      NEW metal2 ( 1308450 1021200 ) M2_M1 ( 1199250 * ) M2_M1 ( * 1001200 0 )
+      NEW metal2 ( 1312350 1051900 ) ( 1323400 * 0 ) ;
+    - d_in[0] ( PIN d_in[0] ) ( u_logic__50_ D ) + USE SIGNAL
+      + ROUTED metal2 ( 189150 3700 0 ) ( * 765900 ) M2_M1 ( * 788100 ) ( 906750 * ) M2_M1 ( * 1232100 )
+     M2_M1 ( 949650 * ) M2_M1 ( * 1254300 ) ( 957450 * 0 ) ;
+    - d_in[1] ( PIN d_in[1] ) ( u_logic__51_ D ) + USE SIGNAL
+      + ROUTED metal2 ( 540150 3700 0 ) ( * 669700 ) M2_M1 ( 945750 * ) M2_M1 ( * 1106300 ) ( 949650 * )
+     ( * 1200650 0 ) ;
+    - d_in[2] ( PIN d_in[2] ) ( u_logic__52_ D ) + USE SIGNAL
+      + ROUTED metal2 ( 891150 3700 0 ) ( * 292500 ) ( 926250 * ) ( * 999000 ) ( 933400 * 0 ) ;
+    - d_in[3] ( PIN d_in[3] ) ( u_logic__53_ D ) + USE SIGNAL
+      + ROUTED metal2 ( 1242150 3700 0 ) ( * 669700 ) M2_M1 ( 1031550 * ) M2_M1 ( * 995300 ) ( 1030900 * )
+     ( * 997150 ) ( 1031550 * 0 ) ;
+    - d_in[4] ( PIN d_in[4] ) ( u_logic__54_ D ) + USE SIGNAL
+      + ROUTED metal2 ( 1589250 3700 0 ) ( * 7400 ) ( 1585350 * ) M2_M1 ( 1210950 * ) M2_M1 ( * 995300 )
+     ( 1210300 * ) ( * 997150 ) ( 1210950 * 0 ) ;
+    - d_in[5] ( PIN d_in[5] ) ( u_logic__55_ D ) + USE SIGNAL
+      + ROUTED metal2 ( 1940250 3700 0 ) ( * 7400 ) ( 1936350 * ) ( * 3700 ) M2_M1 ( 1320150 * ) M2_M1
+     ( * 995300 ) ( 1319500 * ) ( * 997150 ) ( 1320150 * 0 ) ;
+    - d_in[6] ( PIN d_in[6] ) ( u_logic__56_ D ) + USE SIGNAL
+      + ROUTED metal2 ( 2291250 3700 0 ) ( * 85100 ) M2_M1 ( 1331850 * ) M2_M1 ( * 1047100 ) ( 1335750 * 0 ) ;
+    - d_in[7] ( PIN d_in[7] ) ( u_logic__57_ D ) + USE SIGNAL
+      + ROUTED metal1 ( 1950 192400 0 ) ( 863850 * ) M2_M1 ( * 762200 ) M2_M1 ( 914550 * ) M2_M1
+     ( * 1021200 ) M2_M1 ( 934050 * ) M2_M1 ( * 1098900 0 ) ;
+    - en ( PIN en ) ( u_logic__49_ D ) + USE SIGNAL
+      + ROUTED metal1 ( 1950 540200 0 ) ( 1093950 * ) M2_M1 ( * 1021200 ) M2_M1 ( 1054950 * ) M2_M1
+     ( * 1098900 0 ) ;
+    - gs ( PIN gs ) ( u_drv1_gs OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1402050 1304650 0 ) ( * 1520700 ) M2_M1 ( 1433250 * ) M2_M1 ( * 2142300 ) M2_M1
+     ( 2338050 * 0 ) ;
+    - gs_b ( u_drv1_gs IN1 ) ( u_drv0_gs OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1351350 1302400 0 ) ( * 1324600 ) M2_M1 ( 1390350 * ) M2_M1 ( * 1304350 0 ) ;
+    - gs_int ( u_logic__45_ Q ) ( u_drv0_valid IN1 ) ( u_drv0_gs IN1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1285050 1305400 0 ) ( 1288950 * ) ( * 1306100 ) M2_M1 ( 1343550 * ) M2_M1 ( * 1302400 0 )
+      NEW metal2 ( 1343550 1302150 0 ) ( * 1295000 ) ( 1355250 * ) ( * 1302150 0 ) ;
+    - net1 ( u_logic__41_ IN1 ) ( u_logic__37_ IN3 ) ( max_cap1 OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1259700 1150600 ) ( * 1150700 0 )
+      NEW metal2 ( 1259700 1150600 ) ( 1261650 * ) ( * 1180300 ) ( 1246050 * ) ( * 1204350 ) ( 1242800 * 0 )
+      NEW metal2 ( 1242150 1204750 0 ) ( * 1246900 ) ( 1238250 * ) ( * 1256150 0 ) ;
+    - net2 ( max_cap1 IN1 ) ( u_logic__40_ IN3 ) ( max_cap2 OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1118750 1150200 0 ) ( * 1148850 ) ( 1117350 * ) ( * 1124800 ) M2_M1 ( * 1121100 ) ( 1253850 * )
+     ( * 1124800 ) M2_M1 ( * 1104400 ) ( 1250600 * ) ( * 1104450 0 )
+      NEW metal2 ( 1253850 1124800 ) ( * 1152500 0 ) ;
+    - rst_n ( PIN rst_n ) ( u_logic__57_ CLR ) ( u_logic__56_ CLR ) ( u_logic__55_ CLR ) ( u_logic__54_ CLR ) ( u_logic__53_ CLR ) ( u_logic__52_ CLR )
+      ( u_logic__51_ CLR ) ( u_logic__50_ CLR ) ( u_logic__49_ CLR ) ( u_logic__48_ CLR ) ( u_logic__47_ CLR ) ( u_logic__46_ CLR ) ( u_logic__45_ CLR ) + USE SIGNAL
+      + ROUTED metal2 ( 189150 2338400 0 ) ( * 1783400 ) M2_M1 ( 973050 * ) M2_M1 ( * 1250600 0 )
+      NEW metal2 ( 992550 1243200 0 ) ( * 1198800 0 )
+      NEW metal2 ( 965250 1195100 0 ) ( 973050 * ) ( * 1091500 0 )
+      NEW metal2 ( 976950 1091500 0 ) ( * 995300 0 )
+      NEW metal2 ( 976950 991600 0 ) ( * 980500 ) M2_M1 ( 1074450 * ) M2_M1 ( * 991600 0 )
+      NEW metal1 ( 1074450 980500 ) ( 1253850 * ) M2_M1 ( * 991600 0 )
+      NEW metal1 ( 1253850 980500 ) ( 1347450 * ) M2_M1 ( * 991600 0 )
+      NEW metal2 ( 1070550 991600 0 ) ( * 1028600 ) ( 1066650 * ) ( * 1069300 ) ( 1070550 * ) ( * 1095200 0 )
+      NEW metal2 ( 1359150 991600 0 ) ( * 1043400 ) ( 1351350 * 0 )
+      NEW metal2 ( 1351350 1047100 0 ) ( * 1091500 0 )
+      NEW metal2 ( 1363050 1098900 0 ) ( 1366950 * ) ( * 1195100 0 )
+      NEW metal2 ( 1339650 1198800 0 ) ( * 1243200 0 )
+      NEW metal2 ( 1312350 1250600 0 ) ( * 1280200 ) M2_M1 ( 1261650 * ) M2_M1 ( * 1295000 0 ) ;
+    - u_logic__00_ ( u_logic__37_ IN1 ) ( u_logic__27_ OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1230450 1150700 0 ) ( * 1154400 ) ( 1234350 * ) ( * 1204200 ) ( 1235000 * ) ( * 1204350 0 ) ;
+    - u_logic__01_ ( u_logic__35_ IN1 ) ( u_logic__28_ OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1199250 1150700 0 ) ( * 1204200 ) ( 1196000 * ) ( * 1204350 0 ) ;
+    - u_logic__02_ ( u_logic__31_ IN1 ) ( u_logic__29_ OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1121250 1048550 0 ) ( * 1039700 ) ( 1132950 * ) ( * 1053700 ) ( 1136850 * ) ( * 1054500 0 ) ;
+    - u_logic__03_ ( u_logic__31_ IN3 ) ( u_logic__30_ OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1109550 1048550 0 ) ( * 1043400 ) ( 1117350 * ) ( * 1053700 ) ( 1125200 * ) ( * 1050800 0 ) ;
+    - u_logic__04_ ( u_logic__35_ IN2 ) ( u_logic__31_ OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1142700 1049950 ) ( * 1050800 0 )
+      NEW metal2 ( 1142700 1049950 ) ( 1144650 * ) ( * 1154400 ) M2_M1 ( 1191450 * ) M2_M1 ( * 1200600 0 ) ;
+    - u_logic__05_ ( u_logic__42_ IN1 ) ( u_logic__39_ IN3 ) ( u_logic__34_ IN2 ) ( u_logic__32_ OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1082250 1054500 0 ) ( * 1073000 ) M2_M1 ( 1066650 * ) M2_M1 ( * 1180300 ) ( * 1195100 )
+     ( 1062750 * ) ( * 1198800 0 )
+      NEW metal2 ( 1066650 1180300 ) ( 1097850 * ) ( * 1200650 0 )
+      NEW metal1 ( 1082250 1073000 ) ( 1203150 * ) M2_M1 ( * 1100200 0 ) ;
+    - u_logic__06_ ( u_logic__42_ IN2 ) ( u_logic__41_ IN2 ) ( u_logic__34_ IN3 ) ( u_logic__33_ OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1292850 1106300 0 ) ( * 1198800 ) M2_M1 ( 1257750 * ) M2_M1 ( * 1224700 ) M2_M1
+     ( 1093950 * ) ( 1054950 * ) M2_M1 ( * 1204800 0 )
+      NEW metal1 ( 1093950 1224700 ) M2_M1 ( * 1204350 0 )
+      NEW metal2 ( 1257750 1224700 ) ( * 1252450 ) ( 1242150 * 0 ) ;
+    - u_logic__07_ ( u_logic__35_ IN3 ) ( u_logic__34_ OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1113450 1202350 0 ) ( * 1184000 ) M2_M1 ( 1203150 * ) M2_M1 ( * 1204200 ) ( 1203800 * )
+     ( * 1204350 0 ) ;
+    - u_logic__08_ ( u_logic__37_ IN2 ) ( u_logic__35_ OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1211600 1200650 0 ) ( 1230450 * 0 ) ;
+    - u_logic__09_ ( max_cap2 IN1 ) ( u_logic__44_ IN1 ) ( u_logic__36_ OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1101750 1150600 ) ( * 1150700 0 )
+      NEW metal2 ( 1101750 1150600 ) ( 1109550 * ) ( * 1152500 ) ( 1113450 * 0 )
+      NEW metal2 ( 1113450 1152550 0 ) ( * 1172900 ) M2_M1 ( 1132950 * ) M2_M1 ( * 1256150 0 ) ;
+    - u_logic__10_ ( u_logic__40_ IN1 ) ( u_logic__38_ OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1230450 1104400 0 ) ( * 1103100 ) ( 1242150 * 0 ) ;
+    - u_logic__11_ ( u_logic__40_ IN2 ) ( u_logic__39_ OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1214850 1100400 0 ) ( * 1073000 ) M2_M1 ( 1238250 * ) M2_M1 ( * 1098900 0 ) ;
+    - u_logic__12_ ( u_logic__43_ IN3 ) ( u_logic__42_ OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1066650 1202500 0 ) ( * 1203200 ) ( 1074450 * ) ( * 1195100 ) ( 1082250 * ) ( * 1200650 0 ) ;
+    - u_logic__13_ ( u_logic__44_ IN2 ) ( u_logic__43_ OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1090050 1208050 0 ) ( * 1228400 ) M2_M1 ( 1136850 * ) M2_M1 ( * 1252450 0 ) ;
+    - u_logic__14_ ( u_logic__45_ QB ) + USE SIGNAL ;
+    - u_logic__15_ ( u_logic__46_ QB ) + USE SIGNAL ;
+    - u_logic__16_ ( u_logic__47_ QB ) + USE SIGNAL ;
+    - u_logic__17_ ( u_logic__48_ QB ) + USE SIGNAL ;
+    - u_logic__18_ ( u_logic__49_ QB ) + USE SIGNAL ;
+    - u_logic__19_ ( u_logic__50_ QB ) + USE SIGNAL ;
+    - u_logic__20_ ( u_logic__51_ QB ) + USE SIGNAL ;
+    - u_logic__21_ ( u_logic__52_ QB ) + USE SIGNAL ;
+    - u_logic__22_ ( u_logic__53_ QB ) + USE SIGNAL ;
+    - u_logic__23_ ( u_logic__54_ QB ) + USE SIGNAL ;
+    - u_logic__24_ ( u_logic__55_ QB ) + USE SIGNAL ;
+    - u_logic__25_ ( u_logic__56_ QB ) + USE SIGNAL ;
+    - u_logic__26_ ( u_logic__57_ QB ) + USE SIGNAL ;
+    - u_logic_d_in_q[0] ( u_logic__50_ Q ) ( u_logic__43_ IN2 ) + USE SIGNAL
+      + ROUTED metal2 ( 1023750 1254300 0 ) ( * 1228400 ) M2_M1 ( 1078350 * ) M2_M1 ( * 1202500 0 ) ;
+    - u_logic_d_in_q[1] ( u_logic__51_ Q ) ( u_logic__43_ IN1 ) ( u_logic__34_ IN1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1015950 1204000 0 ) ( * 1184000 ) M2_M1 ( 1070550 * ) M2_M1 ( * 1198800 0 )
+      NEW metal1 ( 1070550 1184000 ) ( 1105650 * ) M2_M1 ( * 1200650 0 ) ;
+    - u_logic_d_in_q[2] ( u_logic__52_ Q ) ( u_logic__32_ IN1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1000350 1001200 0 ) ( * 1032300 ) M2_M1 ( 1070550 * ) M2_M1 ( * 1052650 0 ) ;
+    - u_logic_d_in_q[3] ( u_logic__53_ Q ) ( u_logic__32_ IN2 ) ( u_logic__29_ IN1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1097850 1001200 0 ) ( * 1049900 ) ( 1074450 * ) ( * 1050800 0 )
+      NEW metal2 ( 1097850 1049900 ) ( * 1052650 ) ( 1113450 * ) ( * 1048950 0 ) ;
+    - u_logic_d_in_q[4] ( u_logic__54_ Q ) ( u_logic__39_ IN1 ) ( u_logic__33_ IN2 ) ( u_logic__31_ IN2 ) + USE SIGNAL
+      + ROUTED metal2 ( 1277250 1001200 0 ) ( * 1084100 ) M2_M1 ( 1191450 * ) ( 1129050 * ) M2_M1 ( * 1061900 )
+     ( 1129100 * ) ( * 1058200 ) ( 1129050 * ) ( * 1054500 0 )
+      NEW metal1 ( 1191450 1084100 ) M2_M1 ( * 1097050 0 )
+      NEW metal2 ( 1277250 1084100 ) ( * 1098000 ) ( 1273350 * ) ( * 1098900 0 ) ;
+    - u_logic_d_in_q[5] ( u_logic__55_ Q ) ( u_logic__39_ IN2 ) ( u_logic__33_ IN3 ) ( u_logic__30_ IN1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1386450 1001200 0 ) ( * 1032300 ) M2_M1 ( 1281150 * ) M2_M1 ( * 1050800 ) M2_M1
+     ( 1199250 * ) M2_M1 ( * 1032300 ) M2_M1 ( 1101750 * ) M2_M1 ( * 1048650 0 )
+      NEW metal2 ( 1199250 1050800 ) ( * 1098900 0 )
+      NEW metal2 ( 1281150 1050800 ) ( * 1100750 0 ) ;
+    - u_logic_d_in_q[6] ( u_logic__56_ Q ) ( u_logic__38_ IN2 ) ( u_logic__33_ IN4 ) ( u_logic__28_ IN1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1402050 1052650 0 ) ( * 1084100 ) M2_M1 ( 1285050 * ) ( * 1080400 ) ( 1218750 * ) M2_M1
+     ( * 1069300 ) ( 1207050 * ) ( * 1104400 ) ( 1191450 * ) ( * 1148850 0 )
+      NEW metal2 ( 1218750 1080400 ) ( * 1100600 ) ( 1222650 * 0 )
+      NEW metal1 ( 1285050 1080400 ) M2_M1 ( * 1100200 0 ) ;
+    - u_logic_d_in_q[7] ( u_logic__57_ Q ) ( u_logic__38_ IN1 ) ( u_logic__33_ IN1 ) ( u_logic__27_ IN1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1000350 1102600 0 ) ( * 1080400 ) M2_M1 ( 1210950 * ) ( * 1076700 ) ( 1265550 * ) M2_M1
+     ( * 1102600 0 )
+      NEW metal1 ( 1210950 1080400 ) M2_M1 ( * 1104400 ) ( 1214850 * ) ( * 1150700 ) ( 1222650 * 0 )
+      NEW metal2 ( 1214850 1104400 ) ( 1218750 * ) ( * 1104450 0 ) ;
+    - u_logic_en_q ( u_logic__49_ Q ) ( u_logic__36_ IN1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1121250 1102600 0 ) ( * 1111500 ) ( 1093950 * ) ( * 1148850 0 ) ;
+    - u_logic_gs_next ( u_logic__45_ D ) ( u_logic__44_ OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1144650 1256500 0 ) ( * 1280200 ) M2_M1 ( 1218750 * ) M2_M1 ( * 1302400 0 ) ;
+    - u_logic_y[0] ( u_logic__46_ Q ) ( u_drv0_y0 IN1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1390350 1204350 0 ) ( * 1206200 ) ( 1386450 * ) ( * 1198800 ) ( 1394250 * ) ( * 1200650 0 ) ;
+    - u_logic_y[1] ( u_logic__47_ Q ) ( u_drv0_y1 IN1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1386450 1102600 0 ) ( * 1106300 ) ( 1382550 * ) ( * 1098900 ) ( 1390350 * 0 ) ;
+    - u_logic_y[2] ( u_logic__48_ Q ) ( u_drv0_y2 IN1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1363050 1254700 0 ) ( 1370850 * ) ( * 1258000 ) ( 1390350 * ) ( * 1252450 0 ) ;
+    - u_logic_y_next[0] ( u_logic__46_ D ) ( u_logic__37_ OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1249950 1200600 0 ) ( * 1184000 ) M2_M1 ( 1324050 * ) M2_M1 ( * 1200650 0 ) ;
+    - u_logic_y_next[1] ( u_logic__47_ D ) ( u_logic__40_ OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1257750 1098000 ) ( * 1073000 ) M2_M1 ( 1320150 * ) M2_M1 ( * 1098900 0 )
+      NEW metal2 ( 1257750 1098000 ) ( 1258400 * ) ( * 1098900 0 ) ;
+    - u_logic_y_next[2] ( u_logic__48_ D ) ( u_logic__41_ OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1249950 1256500 0 ) ( * 1283900 ) M2_M1 ( 1296750 * ) M2_M1 ( * 1258000 0 ) ;
+    - valid ( PIN valid ) ( u_drv1_valid OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1386450 1304650 0 ) ( * 1794500 ) M2_M1 ( 2338050 * 0 ) ;
+    - valid_b ( u_drv1_valid IN1 ) ( u_drv0_valid OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1363050 1302400 0 ) ( 1374750 * ) ( * 1304250 0 ) ;
+    - y[0] ( PIN y[0] ) ( u_drv1_y0 OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1386450 1152550 0 ) ( * 1132200 ) M2_M1 ( 1433250 * ) M2_M1 ( * 203500 ) M2_M1
+     ( 2338050 * 0 ) ;
+    - y[1] ( PIN y[1] ) ( u_drv1_y1 OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1402050 1000450 0 ) ( * 551300 ) M2_M1 ( 2338050 * 0 ) ;
+    - y[2] ( PIN y[2] ) ( u_drv1_y2 OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1386450 1253950 0 ) ( * 1235800 ) M2_M1 ( 1930500 * ) ( * 1254300 ) ( 2338050 * 0 ) ;
+    - y_b[0] ( u_drv1_y0 IN1 ) ( u_drv0_y0 OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1402050 1200650 0 ) ( * 1195100 ) ( 1374750 * ) ( * 1152550 0 ) ;
+    - y_b[1] ( u_drv1_y1 IN1 ) ( u_drv0_y1 OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1398150 1098900 0 ) ( * 1001200 ) ( 1390350 * ) ( * 1000850 0 ) ;
+    - y_b[2] ( u_drv1_y2 IN1 ) ( u_drv0_y2 OUT1 ) + USE SIGNAL
+      + ROUTED metal2 ( 1398150 1250600 0 ) ( * 1232100 ) M2_M1 ( 1374750 * ) M2_M1 ( * 1252450 0 ) ;
+END NETS
+END DESIGN

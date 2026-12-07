@@ -1,0 +1,28 @@
+
+25. Printing statistics.
+
+=== pri_enc_8to3_core ===
+
+   Number of wires:                 43
+   Number of wire bits:             65
+   Number of public wires:          43
+   Number of public wire bits:      65
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 41
+     ADNR00                          3
+     AND300                          1
+     DFCL11                         13
+     INVR00                         10
+     INVR05                          5
+     NND200                          1
+     NOR200                          2
+     NOR201                          2
+     NOR300                          1
+     NOR400                          1
+     OR3100                          1
+     ORND00                          1
+
+   Chip area for module '\pri_enc_8to3_core': 136.960000
+

@@ -1,0 +1,24 @@
+# PnR Summary Report — pri_enc_8to3_core (SCL 0.8 um CP8D)
+
+## Placement (STEP 5)
+- Die BBox (core block inside frame3mmx3mm at offset +330, +330 um): (0.00, 0.00) to (2340.00, 2340.00) um
+- Core BBox: (912.60, 988.65) to (1427.40, 1368.90) um (132 cols x 15 rows; 8 active rows kept after alternating odd-row deletion)
+- Center M2 PDN blockage: (1150.50, 988.65) to (1189.50, 1368.90) um
+- Active-row site area: 104,401.44 um^2
+- Placed cell area (post-repair_design): 41,424.43 um^2 (39.68% active-row utilization)
+- Placement legality: 0 violations (detailed_placement converged, avg disp 23.2 um, max disp 59.0 um, HPWL 30,100.2 um)
+
+## CTS & Routing (STEP 6)
+- CTS buffers: 3 x INVR04 (clock tree depth 2, dummy load 1 x INVR00)
+- Post-CTS active-row cell area: 42,907.41 um^2 (41.10% active-row utilization)
+- Fillers inserted: 79 instances (FILLER1..FILLER6)
+- Global routing congestion (GRT):
+  - metal1 (Horizontal): 249 / 23,767 tracks used (1.05%), overflow = 0
+  - metal2 (Vertical):   288 / 21,969 tracks used (1.31%), overflow = 0
+  - Total:               537 / 45,736 tracks used (1.17%), Max H/V/Total congestion = 0 / 0 / 0
+- Detailed routing (DRT):
+  - Total wirelength: 32,831 um (metal1: 14,355 um, metal2: 18,476 um)
+  - Total vias: 112 (metal1 -> metal2)
+  - DRT DRC violations: 0
+- Antenna check: 0 net violations, 0 pin violations
+- OpenRCX extraction: 70 nets, 203 rsegs, 203 caps, 197 coupling caps

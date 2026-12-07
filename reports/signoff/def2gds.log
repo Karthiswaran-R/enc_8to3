@@ -1,0 +1,29 @@
+Warning: FOREIGN name SPAD00 differs from MACRO ASPAD00 (line=5434, cell=ASPAD00, file=pads_cp8d.lef)
+Warning: No mapping for purpose 'OUTLINE' - layer is ignored (line=6, cell=, file=pri_enc_core.def)
+Warning: No mapping for purpose 'BLOCKAGE' - layer is ignored (line=256, cell=, file=pri_enc_core.def)
+Warning: Joining path (or parts of it) because of short-edged begin or end segments (layer 'metal2.NET/PIN/SPNET/...' (10/0), first point 1031550,669700) (line=411, cell=, file=pri_enc_core.def)
+Warning: Joining path (or parts of it) because of short-edged begin or end segments (layer 'metal2.NET/PIN/SPNET/...' (10/0), first point 1210950,7400) (line=414, cell=, file=pri_enc_core.def)
+Warning: Joining path (or parts of it) because of short-edged begin or end segments (layer 'metal2.NET/PIN/SPNET/...' (10/0), first point 1320150,3700) (line=417, cell=, file=pri_enc_core.def)
+Warning: Joining path (or parts of it) because of short-edged begin or end segments (layer 'metal2.NET/PIN/SPNET/...' (10/0), first point 1253850,1124800) (line=441, cell=, file=pri_enc_core.def)
+Warning: Joining path (or parts of it) because of short-edged begin or end segments (layer 'metal2.NET/PIN/SPNET/...' (10/0), first point 1230450,1150700) (line=458, cell=, file=pri_enc_core.def)
+Warning: Joining path (or parts of it) because of short-edged begin or end segments (layer 'metal2.NET/PIN/SPNET/...' (10/0), first point 1199250,1150700) (line=460, cell=, file=pri_enc_core.def)
+Warning: Joining path (or parts of it) because of short-edged begin or end segments (layer 'metal2.NET/PIN/SPNET/...' (10/0), first point 1121250,1048550) (line=462, cell=, file=pri_enc_core.def)
+Warning: Joining path (or parts of it) because of short-edged begin or end segments (layer 'metal2.NET/PIN/SPNET/...' (10/0), first point 1203150,1184000) (line=480, cell=, file=pri_enc_core.def)
+Warning: Joining path (or parts of it) because of short-edged begin or end segments (layer 'metal2.NET/PIN/SPNET/...' (10/0), first point 1066650,1202500) (line=492, cell=, file=pri_enc_core.def)
+Warning: Joining path (or parts of it) because of short-edged begin or end segments (layer 'metal2.NET/PIN/SPNET/...' (10/0), first point 1097850,1001200) (line=517, cell=, file=pri_enc_core.def)
+Warning: Joining path (or parts of it) because of short-edged begin or end segments (layer 'metal2.NET/PIN/SPNET/...' (10/0), first point 1277250,1084100) (line=522, cell=, file=pri_enc_core.def)
+Warning: Joining path (or parts of it) because of short-edged begin or end segments (layer 'metal2.NET/PIN/SPNET/...' (10/0), first point 1214850,1104400) (line=537, cell=, file=pri_enc_core.def)
+Warning: Joining path (or parts of it) because of short-edged begin or end segments (layer 'metal2.NET/PIN/SPNET/...' (10/0), first point 1257750,1098000) (line=552, cell=, file=pri_enc_core.def)
+Warning: Joining path (or parts of it) because of short-edged begin or end segments (layer 'metal2.NET/PIN/SPNET/...' (10/0), first point 1398150,1098900) (line=569, cell=, file=pri_enc_core.def)
+======================================================================
+DEF -> GDS conversion
+======================================================================
+  DEF file      : /home/echiphub/OpenLane/designs/project_scl_cp8d/pri_enc_8to3/def/pri_enc_core.def
+  Tech LEF      : /home/echiphub/OpenLane/designs/project_scl_cp8d/pri_enc_8to3/scripts/pdk_v1/digital_cp8d/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.tech/openlane/digital_cp8d/lef/tech_cp8d.lef
+  Cell LEFs     : ['/home/echiphub/OpenLane/designs/project_scl_cp8d/pri_enc_8to3/scripts/pdk_v1/digital_cp8d/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lef/core_cp8d.lef', '/home/echiphub/OpenLane/designs/project_scl_cp8d/pri_enc_8to3/scripts/pdk_v1/digital_cp8d/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lef/corner_cp8d.lef', '/home/echiphub/OpenLane/designs/project_scl_cp8d/pri_enc_8to3/scripts/pdk_v1/digital_cp8d/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/lef/pads_cp8d.lef']
+  Cell GDS libs : ['/home/echiphub/OpenLane/designs/project_scl_cp8d/pri_enc_8to3/scripts/pdk_v1/digital_cp8d/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/gds/std_cells_cp8d.gds', '/home/echiphub/OpenLane/designs/project_scl_cp8d/pri_enc_8to3/scripts/pdk_v1/digital_cp8d/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/gds/pads_cp8d.gds', '/home/echiphub/OpenLane/designs/project_scl_cp8d/pri_enc_8to3/scripts/pdk_v1/digital_cp8d/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.ref/digital_cp8d/gds/CORNER.gds']
+  Layer map     : /home/echiphub/OpenLane/designs/project_scl_cp8d/pri_enc_8to3/scripts/pdk_v1/digital_cp8d/my_dtech_cp8d/Open_Source_SCL_0.8micron_PDK_digital/open_source_scl_cp8d/open_pdks/scl_cp8d/libs.tech/klayout/tech/scl_cp8d.map
+  Output GDS    : /home/echiphub/OpenLane/designs/project_scl_cp8d/pri_enc_8to3/gds/pri_enc_core.gds
+======================================================================
+Top cell(s) after import: ['pri_enc_8to3_core']
+Done. Wrote /home/echiphub/OpenLane/designs/project_scl_cp8d/pri_enc_8to3/gds/pri_enc_core.gds

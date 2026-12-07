@@ -1,0 +1,853 @@
+(DELAYFILE
+ (SDFVERSION "3.0")
+ (DESIGN "pri_enc_8to3")
+ (DATE "Thu Dec  3 13:41:24 2026")
+ (VENDOR "Parallax")
+ (PROGRAM "STA")
+ (VERSION "3.1.0")
+ (DIVIDER /)
+ (TIMESCALE 1ns)
+ (CELL
+  (CELLTYPE "pri_enc_8to3")
+  (INSTANCE)
+  (DELAY
+   (ABSOLUTE
+    (INTERCONNECT clk u_pad_clk/PADIN (0.000::0.000))
+    (INTERCONNECT rst_n u_pad_rst_n/PADIN (0.000::0.000))
+    (INTERCONNECT en u_pad_en/PADIN (0.253::0.253) (0.280::0.280))
+    (INTERCONNECT d_in[7] u_pad_din_7/PADIN (0.253::0.253) (0.280::0.280))
+    (INTERCONNECT d_in[6] u_pad_din_6/PADIN (0.253::0.253) (0.280::0.280))
+    (INTERCONNECT d_in[5] u_pad_din_5/PADIN (0.253::0.253) (0.280::0.280))
+    (INTERCONNECT d_in[4] u_pad_din_4/PADIN (0.253::0.253) (0.280::0.280))
+    (INTERCONNECT d_in[3] u_pad_din_3/PADIN (0.253::0.253) (0.280::0.280))
+    (INTERCONNECT d_in[2] u_pad_din_2/PADIN (0.253::0.253) (0.280::0.280))
+    (INTERCONNECT d_in[1] u_pad_din_1/PADIN (0.253::0.253) (0.280::0.280))
+    (INTERCONNECT d_in[0] u_pad_din_0/PADIN (0.253::0.253) (0.280::0.280))
+    (INTERCONNECT u_core/clkbuf_0_clk/OUT1 u_core/clkbuf_1_0__f_clk/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/clkbuf_0_clk/OUT1 u_core/clkbuf_1_1__f_clk/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/clkbuf_1_0__f_clk/OUT1 u_core/clkload0/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/clkbuf_1_0__f_clk/OUT1 u_core/u_logic__49_/C (0.000::0.000))
+    (INTERCONNECT u_core/clkbuf_1_0__f_clk/OUT1 u_core/u_logic__50_/C (0.000::0.000))
+    (INTERCONNECT u_core/clkbuf_1_0__f_clk/OUT1 u_core/u_logic__51_/C (0.000::0.000))
+    (INTERCONNECT u_core/clkbuf_1_0__f_clk/OUT1 u_core/u_logic__52_/C (0.000::0.000))
+    (INTERCONNECT u_core/clkbuf_1_0__f_clk/OUT1 u_core/u_logic__53_/C (0.000::0.000))
+    (INTERCONNECT u_core/clkbuf_1_0__f_clk/OUT1 u_core/u_logic__57_/C (0.000::0.000))
+    (INTERCONNECT u_core/clkbuf_1_1__f_clk/OUT1 u_core/u_logic__45_/C (0.000::0.000))
+    (INTERCONNECT u_core/clkbuf_1_1__f_clk/OUT1 u_core/u_logic__46_/C (0.000::0.000))
+    (INTERCONNECT u_core/clkbuf_1_1__f_clk/OUT1 u_core/u_logic__47_/C (0.000::0.000))
+    (INTERCONNECT u_core/clkbuf_1_1__f_clk/OUT1 u_core/u_logic__48_/C (0.000::0.000))
+    (INTERCONNECT u_core/clkbuf_1_1__f_clk/OUT1 u_core/u_logic__54_/C (0.000::0.000))
+    (INTERCONNECT u_core/clkbuf_1_1__f_clk/OUT1 u_core/u_logic__55_/C (0.000::0.000))
+    (INTERCONNECT u_core/clkbuf_1_1__f_clk/OUT1 u_core/u_logic__56_/C (0.000::0.000))
+    (INTERCONNECT u_core/max_cap1/OUT1 u_core/u_logic__37_/IN3 (0.000::0.000))
+    (INTERCONNECT u_core/max_cap1/OUT1 u_core/u_logic__41_/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/max_cap2/OUT1 u_core/max_cap1/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/max_cap2/OUT1 u_core/u_logic__40_/IN3 (0.000::0.000))
+    (INTERCONNECT u_core/u_drv0_gs/OUT1 u_core/u_drv1_gs/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_drv0_valid/OUT1 u_core/u_drv1_valid/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_drv0_y0/OUT1 u_core/u_drv1_y0/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_drv0_y1/OUT1 u_core/u_drv1_y1/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_drv0_y2/OUT1 u_core/u_drv1_y2/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_drv1_gs/OUT1 u_pad_gs/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_drv1_valid/OUT1 u_pad_valid/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_drv1_y0/OUT1 u_pad_y_0/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_drv1_y1/OUT1 u_pad_y_1/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_drv1_y2/OUT1 u_pad_y_2/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__27_/OUT1 u_core/u_logic__37_/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__28_/OUT1 u_core/u_logic__35_/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__29_/OUT1 u_core/u_logic__31_/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__30_/OUT1 u_core/u_logic__31_/IN3 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__31_/OUT1 u_core/u_logic__35_/IN2 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__32_/OUT1 u_core/u_logic__34_/IN2 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__32_/OUT1 u_core/u_logic__39_/IN3 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__32_/OUT1 u_core/u_logic__42_/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__33_/OUT1 u_core/u_logic__34_/IN3 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__33_/OUT1 u_core/u_logic__41_/IN2 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__33_/OUT1 u_core/u_logic__42_/IN2 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__34_/OUT1 u_core/u_logic__35_/IN3 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__35_/OUT1 u_core/u_logic__37_/IN2 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__36_/OUT1 u_core/max_cap2/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__36_/OUT1 u_core/u_logic__44_/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__37_/OUT1 u_core/u_logic__46_/D (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__38_/OUT1 u_core/u_logic__40_/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__39_/OUT1 u_core/u_logic__40_/IN2 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__40_/OUT1 u_core/u_logic__47_/D (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__41_/OUT1 u_core/u_logic__48_/D (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__42_/OUT1 u_core/u_logic__43_/IN3 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__43_/OUT1 u_core/u_logic__44_/IN2 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__44_/OUT1 u_core/u_logic__45_/D (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__45_/Q u_core/u_drv0_gs/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__45_/Q u_core/u_drv0_valid/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__46_/Q u_core/u_drv0_y0/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__47_/Q u_core/u_drv0_y1/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__48_/Q u_core/u_drv0_y2/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__49_/Q u_core/u_logic__36_/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__50_/Q u_core/u_logic__43_/IN2 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__51_/Q u_core/u_logic__34_/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__51_/Q u_core/u_logic__43_/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__52_/Q u_core/u_logic__32_/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__53_/Q u_core/u_logic__29_/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__53_/Q u_core/u_logic__32_/IN2 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__54_/Q u_core/u_logic__31_/IN2 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__54_/Q u_core/u_logic__33_/IN2 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__54_/Q u_core/u_logic__39_/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__55_/Q u_core/u_logic__30_/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__55_/Q u_core/u_logic__33_/IN3 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__55_/Q u_core/u_logic__39_/IN2 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__56_/Q u_core/u_logic__28_/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__56_/Q u_core/u_logic__33_/IN4 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__56_/Q u_core/u_logic__38_/IN2 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__57_/Q u_core/u_logic__27_/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__57_/Q u_core/u_logic__33_/IN1 (0.000::0.000))
+    (INTERCONNECT u_core/u_logic__57_/Q u_core/u_logic__38_/IN1 (0.000::0.000))
+    (INTERCONNECT u_pad_clk/OUT1 u_core/clkbuf_0_clk/IN1 (0.000::0.000))
+    (INTERCONNECT u_pad_din_0/OUT1 u_core/u_logic__50_/D (0.000::0.000))
+    (INTERCONNECT u_pad_din_1/OUT1 u_core/u_logic__51_/D (0.000::0.000))
+    (INTERCONNECT u_pad_din_2/OUT1 u_core/u_logic__52_/D (0.000::0.000))
+    (INTERCONNECT u_pad_din_3/OUT1 u_core/u_logic__53_/D (0.000::0.000))
+    (INTERCONNECT u_pad_din_4/OUT1 u_core/u_logic__54_/D (0.000::0.000))
+    (INTERCONNECT u_pad_din_5/OUT1 u_core/u_logic__55_/D (0.000::0.000))
+    (INTERCONNECT u_pad_din_6/OUT1 u_core/u_logic__56_/D (0.000::0.000))
+    (INTERCONNECT u_pad_din_7/OUT1 u_core/u_logic__57_/D (0.000::0.000))
+    (INTERCONNECT u_pad_en/OUT1 u_core/u_logic__49_/D (0.000::0.000))
+    (INTERCONNECT u_pad_gs/PAD gs (0.000::0.000))
+    (INTERCONNECT u_pad_rst_n/OUT1 u_core/u_logic__45_/CLR (0.000::0.000))
+    (INTERCONNECT u_pad_rst_n/OUT1 u_core/u_logic__46_/CLR (0.000::0.000))
+    (INTERCONNECT u_pad_rst_n/OUT1 u_core/u_logic__47_/CLR (0.000::0.000))
+    (INTERCONNECT u_pad_rst_n/OUT1 u_core/u_logic__48_/CLR (0.000::0.000))
+    (INTERCONNECT u_pad_rst_n/OUT1 u_core/u_logic__49_/CLR (0.000::0.000))
+    (INTERCONNECT u_pad_rst_n/OUT1 u_core/u_logic__50_/CLR (0.000::0.000))
+    (INTERCONNECT u_pad_rst_n/OUT1 u_core/u_logic__51_/CLR (0.000::0.000))
+    (INTERCONNECT u_pad_rst_n/OUT1 u_core/u_logic__52_/CLR (0.000::0.000))
+    (INTERCONNECT u_pad_rst_n/OUT1 u_core/u_logic__53_/CLR (0.000::0.000))
+    (INTERCONNECT u_pad_rst_n/OUT1 u_core/u_logic__54_/CLR (0.000::0.000))
+    (INTERCONNECT u_pad_rst_n/OUT1 u_core/u_logic__55_/CLR (0.000::0.000))
+    (INTERCONNECT u_pad_rst_n/OUT1 u_core/u_logic__56_/CLR (0.000::0.000))
+    (INTERCONNECT u_pad_rst_n/OUT1 u_core/u_logic__57_/CLR (0.000::0.000))
+    (INTERCONNECT u_pad_valid/PAD valid (0.000::0.000))
+    (INTERCONNECT u_pad_y_0/PAD y[0] (0.000::0.000))
+    (INTERCONNECT u_pad_y_1/PAD y[1] (0.000::0.000))
+    (INTERCONNECT u_pad_y_2/PAD y[2] (0.000::0.000))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR04")
+  (INSTANCE u_core/clkbuf_0_clk)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.348::0.348) (0.404::0.404))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR04")
+  (INSTANCE u_core/clkbuf_1_0__f_clk)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.419::0.419) (0.470::0.470))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR04")
+  (INSTANCE u_core/clkbuf_1_1__f_clk)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.426::0.426) (0.478::0.478))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR00")
+  (INSTANCE u_core/clkload0)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.221::0.221) (0.237::0.237))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "BUFF00")
+  (INSTANCE u_core/max_cap1)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.991::0.991) (1.113::1.113))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "BUFF00")
+  (INSTANCE u_core/max_cap2)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.887::0.887) (0.982::0.982))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR00")
+  (INSTANCE u_core/u_drv0_gs)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.614::0.614) (0.626::0.626))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR00")
+  (INSTANCE u_core/u_drv0_valid)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.614::0.614) (0.626::0.626))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR00")
+  (INSTANCE u_core/u_drv0_y0)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.592::0.592) (0.610::0.610))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR00")
+  (INSTANCE u_core/u_drv0_y1)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.592::0.592) (0.610::0.610))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR00")
+  (INSTANCE u_core/u_drv0_y2)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.592::0.592) (0.610::0.610))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR05")
+  (INSTANCE u_core/u_drv1_gs)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.487::0.487) (0.576::0.576))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR05")
+  (INSTANCE u_core/u_drv1_valid)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.487::0.487) (0.576::0.576))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR05")
+  (INSTANCE u_core/u_drv1_y0)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.487::0.487) (0.576::0.576))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR05")
+  (INSTANCE u_core/u_drv1_y1)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.487::0.487) (0.576::0.576))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR05")
+  (INSTANCE u_core/u_drv1_y2)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.487::0.487) (0.576::0.576))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR00")
+  (INSTANCE u_core/u_logic__27_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.517::0.517) (0.504::0.504))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR00")
+  (INSTANCE u_core/u_logic__28_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.525::0.525) (0.509::0.509))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR00")
+  (INSTANCE u_core/u_logic__29_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.385::0.385) (0.392::0.392))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR00")
+  (INSTANCE u_core/u_logic__30_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.494::0.494) (0.474::0.474))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "ORND00")
+  (INSTANCE u_core/u_logic__31_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.670::0.670) (0.582::0.582))
+    (IOPATH IN2 OUT1 (0.806::0.806) (0.607::0.607))
+    (IOPATH IN3 OUT1 (0.439::0.439) (0.501::0.501))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "NOR200")
+  (INSTANCE u_core/u_logic__32_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.742::0.742) (0.924::0.924))
+    (IOPATH IN2 OUT1 (0.742::0.742) (0.851::0.851))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "NOR400")
+  (INSTANCE u_core/u_logic__33_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.862::0.862) (0.922::0.922))
+    (IOPATH IN2 OUT1 (0.868::0.868) (0.891::0.891))
+    (IOPATH IN3 OUT1 (0.769::0.769) (0.775::0.775))
+    (IOPATH IN4 OUT1 (0.642::0.642) (0.632::0.632))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "AND300")
+  (INSTANCE u_core/u_logic__34_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.890::0.890) (0.975::0.975))
+    (IOPATH IN2 OUT1 (0.892::0.893) (1.123::1.169))
+    (IOPATH IN3 OUT1 (0.846::0.844) (1.077::1.230))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "ADNR00")
+  (INSTANCE u_core/u_logic__35_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.502::0.502) (0.649::0.649))
+    (IOPATH IN2 OUT1 (0.537::0.550) (0.584::0.613))
+    (IOPATH IN3 OUT1 (0.356::0.362) (0.342::0.343))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "INVR00")
+  (INSTANCE u_core/u_logic__36_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.582::0.582) (0.600::0.600))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "ADNR00")
+  (INSTANCE u_core/u_logic__37_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.664::0.664) (0.819::0.819))
+    (IOPATH IN2 OUT1 (0.672::0.720) (0.754::0.760))
+    (IOPATH IN3 OUT1 (0.558::0.558) (0.506::0.506))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "NOR200")
+  (INSTANCE u_core/u_logic__38_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.499::0.499) (0.696::0.696))
+    (IOPATH IN2 OUT1 (0.542::0.542) (0.609::0.609))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "OR3100")
+  (INSTANCE u_core/u_logic__39_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (1.192::1.192) (1.069::1.069))
+    (IOPATH IN2 OUT1 (1.080::1.080) (1.089::1.089))
+    (IOPATH IN3 OUT1 (0.950::0.951) (1.030::1.061))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "ADNR00")
+  (INSTANCE u_core/u_logic__40_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.667::0.682) (0.827::0.829))
+    (IOPATH IN2 OUT1 (0.694::0.695) (0.756::0.758))
+    (IOPATH IN3 OUT1 (0.511::0.511) (0.473::0.473))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "NOR201")
+  (INSTANCE u_core/u_logic__41_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.469::0.469) (0.689::0.689))
+    (IOPATH IN2 OUT1 (0.446::0.546) (0.618::0.636))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "NND200")
+  (INSTANCE u_core/u_logic__42_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.666::0.704) (0.714::0.714))
+    (IOPATH IN2 OUT1 (0.601::0.740) (0.596::0.602))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "NOR300")
+  (INSTANCE u_core/u_logic__43_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.664::0.664) (0.778::0.778))
+    (IOPATH IN2 OUT1 (0.631::0.631) (0.675::0.675))
+    (IOPATH IN3 OUT1 (0.583::0.587) (0.610::0.624))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "NOR201")
+  (INSTANCE u_core/u_logic__44_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 OUT1 (0.458::0.458) (0.673::0.673))
+    (IOPATH IN2 OUT1 (0.445::0.510) (0.582::0.583))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "DFCL11")
+  (INSTANCE u_core/u_logic__45_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH C QB (2.428::2.428) (2.893::2.893))
+    (IOPATH C Q (3.509::3.509) (3.079::3.079))
+    (IOPATH CLR QB (0.000::0.000))
+    (IOPATH CLR Q () (0.000::0.000))
+   )
+  )
+  (TIMINGCHECK
+    (SETUP (posedge D) (posedge C) (0.345::0.354))
+    (SETUP (negedge D) (posedge C) (0.166::0.194))
+    (HOLD (posedge D) (posedge C) (0.578::0.574))
+    (HOLD (negedge D) (posedge C) (0.286::0.273))
+    (WIDTH (negedge CLR) (0.000::0.000))
+  )
+ )
+ (CELL
+  (CELLTYPE "DFCL11")
+  (INSTANCE u_core/u_logic__46_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH C QB (2.428::2.428) (2.893::2.893))
+    (IOPATH C Q (3.428::3.428) (2.981::2.981))
+    (IOPATH CLR QB (0.000::0.000))
+    (IOPATH CLR Q () (0.000::0.000))
+   )
+  )
+  (TIMINGCHECK
+    (SETUP (posedge D) (posedge C) (0.356::0.389))
+    (SETUP (negedge D) (posedge C) (0.164::0.260))
+    (HOLD (posedge D) (posedge C) (0.573::0.559))
+    (HOLD (negedge D) (posedge C) (0.288::0.239))
+    (WIDTH (negedge CLR) (0.000::0.000))
+  )
+ )
+ (CELL
+  (CELLTYPE "DFCL11")
+  (INSTANCE u_core/u_logic__47_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH C QB (2.428::2.428) (2.893::2.893))
+    (IOPATH C Q (3.428::3.428) (2.981::2.981))
+    (IOPATH CLR QB (0.000::0.000))
+    (IOPATH CLR Q () (0.000::0.000))
+   )
+  )
+  (TIMINGCHECK
+    (SETUP (posedge D) (posedge C) (0.351::0.387))
+    (SETUP (negedge D) (posedge C) (0.155::0.259))
+    (HOLD (posedge D) (posedge C) (0.575::0.560))
+    (HOLD (negedge D) (posedge C) (0.292::0.239))
+    (WIDTH (negedge CLR) (0.000::0.000))
+  )
+ )
+ (CELL
+  (CELLTYPE "DFCL11")
+  (INSTANCE u_core/u_logic__48_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH C QB (2.428::2.428) (2.893::2.893))
+    (IOPATH C Q (3.428::3.428) (2.981::2.981))
+    (IOPATH CLR QB (0.000::0.000))
+    (IOPATH CLR Q () (0.000::0.000))
+   )
+  )
+  (TIMINGCHECK
+    (SETUP (posedge D) (posedge C) (0.345::0.362))
+    (SETUP (negedge D) (posedge C) (0.174::0.195))
+    (HOLD (posedge D) (posedge C) (0.578::0.571))
+    (HOLD (negedge D) (posedge C) (0.282::0.272))
+    (WIDTH (negedge CLR) (0.000::0.000))
+  )
+ )
+ (CELL
+  (CELLTYPE "DFCL11")
+  (INSTANCE u_core/u_logic__49_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH C QB (2.426::2.426) (2.891::2.891))
+    (IOPATH C Q (3.426::3.426) (2.979::2.979))
+    (IOPATH CLR QB (0.000::0.000))
+    (IOPATH CLR Q () (0.000::0.000))
+   )
+  )
+  (TIMINGCHECK
+    (SETUP (posedge D) (posedge C) (0.432::0.432))
+    (SETUP (negedge D) (posedge C) (0.300::0.300))
+    (HOLD (posedge D) (posedge C) (0.540::0.540))
+    (HOLD (negedge D) (posedge C) (0.218::0.218))
+    (WIDTH (negedge CLR) (0.000::0.000))
+  )
+ )
+ (CELL
+  (CELLTYPE "DFCL11")
+  (INSTANCE u_core/u_logic__50_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH C QB (2.426::2.426) (2.891::2.891))
+    (IOPATH C Q (3.525::3.525) (3.099::3.099))
+    (IOPATH CLR QB (0.000::0.000))
+    (IOPATH CLR Q () (0.000::0.000))
+   )
+  )
+  (TIMINGCHECK
+    (SETUP (posedge D) (posedge C) (0.432::0.432))
+    (SETUP (negedge D) (posedge C) (0.300::0.300))
+    (HOLD (posedge D) (posedge C) (0.540::0.540))
+    (HOLD (negedge D) (posedge C) (0.218::0.218))
+    (WIDTH (negedge CLR) (0.000::0.000))
+  )
+ )
+ (CELL
+  (CELLTYPE "DFCL11")
+  (INSTANCE u_core/u_logic__51_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH C QB (2.426::2.426) (2.891::2.891))
+    (IOPATH C Q (3.633::3.633) (3.236::3.236))
+    (IOPATH CLR QB (0.000::0.000))
+    (IOPATH CLR Q () (0.000::0.000))
+   )
+  )
+  (TIMINGCHECK
+    (SETUP (posedge D) (posedge C) (0.432::0.432))
+    (SETUP (negedge D) (posedge C) (0.300::0.300))
+    (HOLD (posedge D) (posedge C) (0.540::0.540))
+    (HOLD (negedge D) (posedge C) (0.218::0.218))
+    (WIDTH (negedge CLR) (0.000::0.000))
+  )
+ )
+ (CELL
+  (CELLTYPE "DFCL11")
+  (INSTANCE u_core/u_logic__52_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH C QB (2.426::2.426) (2.891::2.891))
+    (IOPATH C Q (3.464::3.464) (3.025::3.025))
+    (IOPATH CLR QB (0.000::0.000))
+    (IOPATH CLR Q () (0.000::0.000))
+   )
+  )
+  (TIMINGCHECK
+    (SETUP (posedge D) (posedge C) (0.432::0.432))
+    (SETUP (negedge D) (posedge C) (0.300::0.300))
+    (HOLD (posedge D) (posedge C) (0.540::0.540))
+    (HOLD (negedge D) (posedge C) (0.218::0.218))
+    (WIDTH (negedge CLR) (0.000::0.000))
+  )
+ )
+ (CELL
+  (CELLTYPE "DFCL11")
+  (INSTANCE u_core/u_logic__53_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH C QB (2.426::2.426) (2.891::2.891))
+    (IOPATH C Q (3.547::3.547) (3.127::3.127))
+    (IOPATH CLR QB (0.000::0.000))
+    (IOPATH CLR Q () (0.000::0.000))
+   )
+  )
+  (TIMINGCHECK
+    (SETUP (posedge D) (posedge C) (0.432::0.432))
+    (SETUP (negedge D) (posedge C) (0.300::0.300))
+    (HOLD (posedge D) (posedge C) (0.540::0.540))
+    (HOLD (negedge D) (posedge C) (0.218::0.218))
+    (WIDTH (negedge CLR) (0.000::0.000))
+  )
+ )
+ (CELL
+  (CELLTYPE "DFCL11")
+  (INSTANCE u_core/u_logic__54_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH C QB (2.428::2.428) (2.893::2.893))
+    (IOPATH C Q (3.885::3.885) (3.554::3.554))
+    (IOPATH CLR QB (0.000::0.000))
+    (IOPATH CLR Q () (0.000::0.000))
+   )
+  )
+  (TIMINGCHECK
+    (SETUP (posedge D) (posedge C) (0.430::0.430))
+    (SETUP (negedge D) (posedge C) (0.298::0.298))
+    (HOLD (posedge D) (posedge C) (0.542::0.542))
+    (HOLD (negedge D) (posedge C) (0.220::0.220))
+    (WIDTH (negedge CLR) (0.000::0.000))
+  )
+ )
+ (CELL
+  (CELLTYPE "DFCL11")
+  (INSTANCE u_core/u_logic__55_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH C QB (2.428::2.428) (2.893::2.893))
+    (IOPATH C Q (3.850::3.850) (3.511::3.511))
+    (IOPATH CLR QB (0.000::0.000))
+    (IOPATH CLR Q () (0.000::0.000))
+   )
+  )
+  (TIMINGCHECK
+    (SETUP (posedge D) (posedge C) (0.430::0.430))
+    (SETUP (negedge D) (posedge C) (0.298::0.298))
+    (HOLD (posedge D) (posedge C) (0.542::0.542))
+    (HOLD (negedge D) (posedge C) (0.220::0.220))
+    (WIDTH (negedge CLR) (0.000::0.000))
+  )
+ )
+ (CELL
+  (CELLTYPE "DFCL11")
+  (INSTANCE u_core/u_logic__56_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH C QB (2.428::2.428) (2.893::2.893))
+    (IOPATH C Q (3.819::3.819) (3.472::3.472))
+    (IOPATH CLR QB (0.000::0.000))
+    (IOPATH CLR Q () (0.000::0.000))
+   )
+  )
+  (TIMINGCHECK
+    (SETUP (posedge D) (posedge C) (0.430::0.430))
+    (SETUP (negedge D) (posedge C) (0.298::0.298))
+    (HOLD (posedge D) (posedge C) (0.542::0.542))
+    (HOLD (negedge D) (posedge C) (0.220::0.220))
+    (WIDTH (negedge CLR) (0.000::0.000))
+  )
+ )
+ (CELL
+  (CELLTYPE "DFCL11")
+  (INSTANCE u_core/u_logic__57_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH C QB (2.426::2.426) (2.891::2.891))
+    (IOPATH C Q (3.795::3.795) (3.442::3.442))
+    (IOPATH CLR QB (0.000::0.000))
+    (IOPATH CLR Q () (0.000::0.000))
+   )
+  )
+  (TIMINGCHECK
+    (SETUP (posedge D) (posedge C) (0.432::0.432))
+    (SETUP (negedge D) (posedge C) (0.300::0.300))
+    (HOLD (posedge D) (posedge C) (0.540::0.540))
+    (HOLD (negedge D) (posedge C) (0.218::0.218))
+    (WIDTH (negedge CLR) (0.000::0.000))
+  )
+ )
+ (CELL
+  (CELLTYPE "SPAD00")
+  (INSTANCE u_pad_clk)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH PADIN OUT1 (0.093::0.093) (0.092::0.092))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "SPAD00")
+  (INSTANCE u_pad_din_0)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH PADIN OUT1 (0.176::0.176) (0.163::0.163))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "SPAD00")
+  (INSTANCE u_pad_din_1)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH PADIN OUT1 (0.176::0.176) (0.163::0.163))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "SPAD00")
+  (INSTANCE u_pad_din_2)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH PADIN OUT1 (0.176::0.176) (0.163::0.163))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "SPAD00")
+  (INSTANCE u_pad_din_3)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH PADIN OUT1 (0.176::0.176) (0.163::0.163))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "SPAD00")
+  (INSTANCE u_pad_din_4)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH PADIN OUT1 (0.176::0.176) (0.163::0.163))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "SPAD00")
+  (INSTANCE u_pad_din_5)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH PADIN OUT1 (0.176::0.176) (0.163::0.163))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "SPAD00")
+  (INSTANCE u_pad_din_6)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH PADIN OUT1 (0.176::0.176) (0.163::0.163))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "SPAD00")
+  (INSTANCE u_pad_din_7)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH PADIN OUT1 (0.176::0.176) (0.163::0.163))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "SPAD00")
+  (INSTANCE u_pad_en)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH PADIN OUT1 (0.176::0.176) (0.163::0.163))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "OTPD02")
+  (INSTANCE u_pad_gs)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 PAD (1.395::1.395) (1.471::1.471))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "SPAD00")
+  (INSTANCE u_pad_rst_n)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH PADIN OUT1 (0.193::0.193) (0.192::0.192))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "OTPD02")
+  (INSTANCE u_pad_valid)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 PAD (1.395::1.395) (1.471::1.471))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "OTPD02")
+  (INSTANCE u_pad_y_0)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 PAD (1.395::1.395) (1.471::1.471))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "OTPD02")
+  (INSTANCE u_pad_y_1)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 PAD (1.395::1.395) (1.471::1.471))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "OTPD02")
+  (INSTANCE u_pad_y_2)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH IN1 PAD (1.395::1.395) (1.471::1.471))
+   )
+  )
+ )
+)

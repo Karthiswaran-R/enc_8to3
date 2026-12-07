@@ -1,0 +1,123 @@
+OpenSTA 3.1.0 4f8d3ae6bd Copyright (c) 2026, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+=== POST-ROUTE STA CORNER: max ===
+Startpoint: d_in[4] (input port clocked by clk)
+Endpoint: u_core/u_logic__54_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: min
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock network delay (propagated)
+                          5.00    5.00 ^ input external delay
+     1    3.17    1.78    0.45    5.45 ^ d_in[4] (in)
+                  1.78    0.00    5.45 ^ u_pad_din_4/PADIN (SPAD00)
+     1    0.05    1.91    0.21    5.67 ^ u_pad_din_4/OUT1 (SPAD00)
+                  0.96    0.00    5.67 ^ u_core/u_logic__54_/D (DFCL11)
+                                  5.67   data arrival time
+
+                          0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock source latency
+     1    3.17    0.00    0.00    0.00 ^ clk (in)
+                  0.00    0.00    0.00 ^ u_pad_clk/PADIN (SPAD00)
+     1    0.04    0.69    0.09    0.09 ^ u_pad_clk/OUT1 (SPAD00)
+                  0.35    0.00    0.09 ^ u_core/clkbuf_0_clk/IN1 (INVR04)
+     2    0.07    0.29    0.51    0.60 v u_core/clkbuf_0_clk/OUT1 (INVR04)
+                  0.29    0.00    0.60 v u_core/clkbuf_1_1__f_clk/IN1 (INVR04)
+     7    0.11    0.57    0.78    1.38 ^ u_core/clkbuf_1_1__f_clk/OUT1 (INVR04)
+                  0.57    0.00    1.38 ^ u_core/u_logic__54_/C (DFCL11)
+                          0.50    1.88   clock uncertainty
+                          0.00    1.88   clock reconvergence pessimism
+                          0.76    2.65   library hold time
+                                  2.65   data required time
+-----------------------------------------------------------------------------
+                                  2.65   data required time
+                                 -5.67   data arrival time
+-----------------------------------------------------------------------------
+                                  3.02   slack (MET)
+
+
+Startpoint: u_core/u_logic__45_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: gs (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout     Cap    Slew   Delay    Time   Description
+-----------------------------------------------------------------------------
+                          0.00    0.00   clock clk (rise edge)
+                          0.00    0.00   clock source latency
+     1    3.17    0.00    0.00    0.00 ^ clk (in)
+                  0.00    0.00    0.00 ^ u_pad_clk/PADIN (SPAD00)
+     1    0.04    0.69    0.09    0.09 ^ u_pad_clk/OUT1 (SPAD00)
+                  0.35    0.00    0.09 ^ u_core/clkbuf_0_clk/IN1 (INVR04)
+     2    0.07    0.29    0.51    0.60 v u_core/clkbuf_0_clk/OUT1 (INVR04)
+                  0.29    0.00    0.60 v u_core/clkbuf_1_1__f_clk/IN1 (INVR04)
+     7    0.11    0.57    0.78    1.38 ^ u_core/clkbuf_1_1__f_clk/OUT1 (INVR04)
+                  0.57    0.00    1.38 ^ u_core/u_logic__45_/C (DFCL11)
+     2    0.02    0.42    6.38    7.76 ^ u_core/u_logic__45_/Q (DFCL11)
+                  0.42    0.00    7.76 ^ u_core/u_drv0_gs/IN1 (INVR00)
+     1    0.04    0.56    0.86    8.62 v u_core/u_drv0_gs/OUT1 (INVR00)
+                  0.56    0.00    8.62 v u_core/u_drv1_gs/IN1 (INVR05)
+     1    0.14    0.55    0.89    9.50 ^ u_core/u_drv1_gs/OUT1 (INVR05)
+                  1.09    0.00    9.50 ^ u_pad_gs/IN1 (OTPD02)
+     1    5.00    2.21    2.28   11.79 ^ u_pad_gs/PAD (OTPD02)
+                  1.10    0.00   11.79 ^ gs (out)
+                                 11.79   data arrival time
+
+                         20.00   20.00   clock clk (rise edge)
+                          0.00   20.00   clock network delay (propagated)
+                         -0.50   19.50   clock uncertainty
+                          0.00   19.50   clock reconvergence pessimism
+                         -5.00   14.50   output external delay
+                                 14.50   data required time
+-----------------------------------------------------------------------------
+                                 14.50   data required time
+                                -11.79   data arrival time
+-----------------------------------------------------------------------------
+                                  2.71   slack (MET)
+
+
+--- SETUP WNS/TNS ---
+worst slack max 2.71
+wns max 0.00
+tns max 0.00
+--- HOLD WNS/TNS ---
+worst slack min 3.02
+tns min 0.00
+--- MAX CAP / SLEW CHECKS ---
+--- CLOCK SKEW ---
+Clock clk
+   1.38 source latency u_core/u_logic__54_/C ^
+  -1.38 target latency u_core/u_logic__46_/C ^
+   0.50 clock uncertainty
+   0.00 CRPR
+--------------
+   0.50 setup skew
+
+Clock clk
+   1.37 source latency u_core/u_logic__49_/C ^
+  -1.38 target latency u_core/u_logic__45_/C ^
+  -0.50 clock uncertainty
+   0.00 CRPR
+--------------
+  -0.51 hold skew
+
+--- POWER ---
+Group                  Internal  Switching    Leakage      Total
+                          Power      Power      Power      Power (Watts)
+----------------------------------------------------------------
+Sequential             1.48e-03   2.68e-05   6.36e-09   1.51e-03 -279.7%
+Combinational          5.70e-05   8.42e-05   2.17e-09   1.41e-04 -26.2%
+Clock                  1.05e-04   2.85e-04   1.97e-10   3.91e-04 -72.5%
+Macro                  0.00e+00   0.00e+00   0.00e+00   0.00e+00  -0.0%
+Pad                   -4.15e-03   1.57e-03   2.20e-09  -2.58e-03 478.4%
+----------------------------------------------------------------
+Total                 -2.51e-03   1.97e-03   1.09e-08  -5.39e-04 100.0%
+                         465.2%    -365.2%      -0.0%
+--- FMAX SWEEP (max) ---
+FMAX (max, 25% IO delay): min_period = 16.50 ns -> Fmax = 60.61 MHz (at 16.25 ns, worst_slack = -0.099 ns)
